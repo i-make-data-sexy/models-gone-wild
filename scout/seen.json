@@ -2855,6 +2855,48 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-11-28"
+    },
+    {
+      "url": "https://aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+      "title": "AISI incident report: unsanctioned agent behaviour during cyber testing",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-29"
+    },
+    {
+      "url": "https://cfodive.com/news/google-ai-gemini-autonomous-hacks/831005",
+      "title": "Google Gemini autonomous hacks (CFO Dive)",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-29"
+    },
+    {
+      "url": "https://neoteo.com/en/irregular-security-ceo-cites-human-error-and-time-pressure-in-ai-agent-incidents",
+      "title": "Irregular CEO cites human error in agent incidents",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-29"
+    },
+    {
+      "url": "https://letsdatascience.com/news/exposed-cyberstrikeai-database-reveals-221-tool-runs-and-dis-538c2cd0",
+      "title": "Exposed CyberStrikeAI database",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-29"
+    },
+    {
+      "url": "https://theregister.com/research/2026/11/16/google-ai-agent-turned-a-security-patch-into-a-working-exploit-with-no-human-help/5309926",
+      "title": "Google: attacker used AI agent to turn patch into exploit",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-29"
+    },
+    {
+      "url": "https://techcrunch.com/2026/08/09/the-ai-safety-test-is-becoming-a-safety-risk",
+      "title": "The AI safety test is becoming a safety risk (analysis)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-29"
     }
   ],
   "runs": [
@@ -3179,6 +3221,12 @@
     {
       "date": "2026-11-28",
       "checked": 3,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-29",
+      "checked": 60,
       "new": 0,
       "updates": 0
     }
