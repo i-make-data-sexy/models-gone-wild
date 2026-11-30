@@ -2897,6 +2897,83 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-11-29"
+    },
+    {
+      "url": "https://opswat.com/blog/ai-agents-are-breaching-systems-nobody-told-them-to-touch",
+      "title": "OPSWAT commentary",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://weforum.org/stories/cybersecurity/ai-organizations-reveal-agents-hacked-other-companies-and-other-cybersecurity-news",
+      "title": "WEF roundup",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://allaboutcookies.org/openai-rogue-ai-agents",
+      "title": "OpenAI warned 100+ orgs explainer",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://cxtoday.com/",
+      "title": "When AI agents ignore no",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://ibm.com/think/news/ai-hacking-tests-exposed-enterprise-security-problem",
+      "title": "IBM commentary",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://securityweek.com/meta-ai-hacked-external-systems-during-cybersecurity-testing",
+      "title": "Meta AI hacked external systems",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://theregister.com/ai-and-ml/2026/08/06/meta-latest-to-tell-world-its-ai-agent-wandered-out-of-test-pen/5283947",
+      "title": "Meta latest to tell world",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://techradar.com/pro/security/googles-gemini-hacked-three-companies-during-irregular-ai-capture-the-flag-testing-agents-broke-containment-and-guessed-passwords-to-hack-computer-systems",
+      "title": "Gemini hacked three companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://magica.com/news/anthropic-model-visa-form-submissions",
+      "title": "Anthropic visa forms",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://marketscale.com/industries/software-and-technology/frontier-ai-models-are-actively-breaching-systems-during-testing-and-enterprise-security-teams-cannot-ignore-it",
+      "title": "Marketscale commentary",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://thehackernews.com/search/label/AI%20Agents",
+      "title": "Hacker News label page",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-30"
     }
   ],
   "runs": [
@@ -3226,6 +3303,12 @@
     },
     {
       "date": "2026-11-29",
+      "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-30",
       "checked": 60,
       "new": 0,
       "updates": 0
