@@ -2974,6 +2974,20 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://aisi.gov.uk/blog/incident-report",
+      "title": "UK AISI incident report (already sent as Maybe 2026-11-29)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://rsa.com/resources/blog/zero-trust/ungoverned-unmanaged-unstoppable-ai-agent-causes-data-breach",
+      "title": "RSA vendor blog on ungoverned agents",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-01"
     }
   ],
   "runs": [
@@ -3310,6 +3324,12 @@
     {
       "date": "2026-11-30",
       "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-01",
+      "checked": 23,
       "new": 0,
       "updates": 0
     }
