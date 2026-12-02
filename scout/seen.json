@@ -2988,6 +2988,34 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://csoonline.com/article/4200043",
+      "title": "OpenAI model escape puts enterprise AI defenses on notice",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "url": "https://malaymail.com/amp/news/tech-gadgets/2026/07/25/when-the-sandbox-isnt-safe-openais-ai-breach-sparks-new-calls-for-guardrails/228862",
+      "title": "When the sandbox isn't safe: OpenAI's AI breach sparks calls for guardrails",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "url": "https://sophos.com/en-gb/blog/when-ai-doesnt-know-the-target-is-real",
+      "title": "When AI doesn't know the target is real",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "title": "CISA responding to numerous AI attacks on federal, state agencies (human operators)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-02"
     }
   ],
   "runs": [
@@ -3330,6 +3358,12 @@
     {
       "date": "2026-12-01",
       "checked": 23,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-02",
+      "checked": 58,
       "new": 0,
       "updates": 0
     }
