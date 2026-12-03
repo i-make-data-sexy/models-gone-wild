@@ -3016,6 +3016,34 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-02"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-08-18-dd5a",
+      "title": "OECD AI access control failures",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap",
+      "title": "AI agents shared responsibility gap (opinion)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://wjla.com/news/nation-world/as-ai-agents-act-on-their-own-governments-face-growing-questions-about-control-openai-australia-medicare-hack-rogue-agents-cybersecurity",
+      "title": "Governments face questions about control",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://remio.ai/post/anthropic-ai-incident-reporting-is-now-a-white-house-mandate-after-claude-crosse",
+      "title": "Anthropic incident reporting White House mandate",
+      "case": "visa",
+      "status": "case",
+      "first_seen": "2026-12-03"
     }
   ],
   "runs": [
@@ -3364,6 +3392,12 @@
     {
       "date": "2026-12-02",
       "checked": 58,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-03",
+      "checked": 22,
       "new": 0,
       "updates": 0
     }
