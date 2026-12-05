@@ -3079,6 +3079,20 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-04"
+    },
+    {
+      "url": "https://wjla.com/news/nation-world/ai-safety-warnings-mount-as-frontier-models-test-new-limits-artificial-intelligence-model-testing-safety-guidelines-regulations-congress",
+      "title": "AI safety warnings mount as frontier models test new limits",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-05"
+    },
+    {
+      "url": "https://tomsguide.com/ai/ai-agents-are-going-rogue-heres-what-you-need-to-know-if-you-use-chatgpt-gemini-or-claude",
+      "title": "AI agents are going rogue explainer",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-05"
     }
   ],
   "runs": [
@@ -3439,6 +3453,12 @@
     {
       "date": "2026-12-04",
       "checked": 35,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-05",
+      "checked": 21,
       "new": 0,
       "updates": 0
     }
