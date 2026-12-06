@@ -3093,6 +3093,27 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-05"
+    },
+    {
+      "url": "https://malwarebytes.com/",
+      "title": "Malwarebytes on Medicare portal incident",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "url": "https://fastcompany.com/91616293/ai-hacking-hugging-face-openai-anthropic",
+      "title": "Fast Company on AI hacking Hugging Face",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "url": "https://securityweek.com/first-agentic-ai-data-breach-reported-to-spanish-regulator/amp",
+      "title": "First agentic AI data breach reported to Spanish regulator",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-06"
     }
   ],
   "runs": [
@@ -3459,6 +3480,12 @@
     {
       "date": "2026-12-05",
       "checked": 21,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-06",
+      "checked": 60,
       "new": 0,
       "updates": 0
     }
