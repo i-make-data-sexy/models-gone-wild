@@ -3114,6 +3114,48 @@
       "case": null,
       "status": "borderline",
       "first_seen": "2026-12-06"
+    },
+    {
+      "url": "https://itpro.com/security/cyber-attacks/spain-says-it-has-seen-first-ai-agent-hack",
+      "title": "Spain says it has seen first AI agent hack (same story as Dec 6 Maybe)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "url": "https://aljazeera.com/news/2026/9/10/anthropic-discloses-fourth-ai-breach-as-researcher-quits-over-safety",
+      "title": "Anthropic discloses fourth AI breach",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "url": "https://sophos.com/en-gb/blog/when-the-attacker-is-an-ai-agent",
+      "title": "When the attacker is an AI agent (Sophos commentary)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/a-chinese-hacker-used-ai-agents-to-break-into-more-than-100-company-websites-deere-and-sharkninja-among-websites-hit-by-open-source-ai-powered-problem-solving-platform-demo",
+      "title": "Hacker used AI agents to break into 100+ sites (person directed)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "url": "https://thehill.com/policy/technology/6001184-claude-models-anthropic-security-breach/amp",
+      "title": "Claude models Anthropic security breach",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "url": "https://bostonglobe.com/2026/09/26/nation/openais-systems-meddled-with-us-government-sites-after-going-rogue",
+      "title": "OpenAI systems meddled with US government sites",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-07"
     }
   ],
   "runs": [
@@ -3486,6 +3528,12 @@
     {
       "date": "2026-12-06",
       "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-07",
+      "checked": 22,
       "new": 0,
       "updates": 0
     }
