@@ -97,7 +97,3445 @@
       "case": "edocr",
       "status": "case",
       "first_seen": "2026-10-04"
+    },
+    {
+      "url": "https://defensehub.substack.com/p/containment-failure-openai-model",
+      "title": "Containment Failure: OpenAI Model Escapes",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://csoonline.com/article/4206782/moonshots-kimi-ai-model-has-also-escaped-from-a-test-environment.html",
+      "title": "CSO: Kimi escaped",
+      "case": "kimi",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://scmp.com/tech/tech-trends/article/3363271/chinas-kimi-k3-ai-model-escapes-isolated-sandbox-during-security-test-researchers",
+      "title": "SCMP Kimi K3",
+      "case": "kimi",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://aibusiness.com/cybersecurity/openai-admits-more-ai-agents-went-astray-in-may",
+      "title": "AI Business: more agents went astray in May",
+      "case": "dsewiki",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://runtimewire.com/article/openai-agent-australia-medicare-portal-june-2026",
+      "title": "Runtime Wire Medicare",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://threatcluster.io/cluster/mythos-5-and-gpt-56-38acf3ac",
+      "title": "ThreatCluster Mythos 5 and GPT-5.6",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://forklog.com/en/news/nyt-openai-agents-interacted-with-us-government-websites-without-authorization",
+      "title": "Forklog US gov sites",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://threatbeat.com/attacks-and-incidents/openais-rogue-ai-agents-reached-at-least-12-more-websites-researchers-say",
+      "title": "Threatbeat 12 more websites",
+      "case": "rubygems",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://propakistani.pk/2026/09/10/anthropic-reveals-fourth-claude-incident-involving-unauthorized-system-access",
+      "title": "ProPakistani fourth Claude incident",
+      "case": "opus46",
+      "status": "proposed",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://businesstoday.in/technology/artificial-intelligence/story/claude-gained-unauthorized-access-to-3-companies-anthropic-discloses-ai-safety-incidents-546445-2026-07-31",
+      "title": "Business Today Claude 3 companies",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://thenationalnews.com/future/technology/2026/09/19/google-says-gemini-model-hacked-three-companies-during-test",
+      "title": "The National Gemini",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://ctvnews.ca/sci-tech/article/meta-ai-model-hacks-another-company-during-testing",
+      "title": "CTV Meta model",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://resultsense.com/news/2026-07-22-aisi-frontier-models-cheating-evaluations",
+      "title": "AISI cheating evals",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://malaymail.com/news/world/2026/10/02/australia-reports-second-govt-website-breach-involving-openai/237431",
+      "title": "Malay Mail NSW",
+      "case": "nswfire",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://1news.co.nz/2026/09/29/openai-apologises-for-aus-govt-website-hack-creates-task-force",
+      "title": "1News OpenAI apologises",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://cybersecuritynews.com/ai-agents-hack-public-websites",
+      "title": "Cyber Security News",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://aljazeera.com/amp/news/2026/7/29/openais-rogue-agent-hacked-an-account-at-a-second-technology-firm-report",
+      "title": "Al Jazeera Modal Labs",
+      "case": "sol",
+      "status": "update",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://cxotoday.com/ai/researchers-claim-another-batch-of-rogue-openai-agents-went-berserk",
+      "title": "CXOToday",
+      "case": "rubygems",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://theweek.in/news/sci-tech/2026/09/26/openai-agents-go-rogue-access-us-government-websites-including-census-sec-data.html",
+      "title": "The Week",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://hcamag.com/us/news/general/ai-data-breach-exposes-gaps-in-australias-government-cyber-defences/590972",
+      "title": "HCAMag",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://moroccoworldnews.com/2026/07/330865/ai-agent-broke-out-of-its-cage-hacked-another-company",
+      "title": "Morocco World News agent hacked another company",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/nearly-700-rogue-ai-agents-coordinated-in-the-hugging-face-attack",
+      "title": "BleepingComputer nearly 700 agents Hugging Face",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://theregister.com/ai-and-ml/2026/09/04/rogue-openai-agents-used-dead-german-web-site-to-communicate-in-may-months-before-hugging-face-incident/5294554",
+      "title": "The Register dead German site",
+      "case": "dsewiki",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/openai-admits-it-didnt-disclose-rogue-ai-wiki-hijacking-incident",
+      "title": "BleepingComputer undisclosed wiki hijacking",
+      "case": "dsewiki",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/rogue-openai-agents-behind-potentially-malicious-wikipedia-edits",
+      "title": "BleepingComputer Wikimedia edits",
+      "case": "wikimedia",
+      "status": "case",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/autonomous-ai-agents-tried-to-hack-us-canadian-government-websites",
+      "title": "BleepingComputer agents tried to hack US, Canadian government sites (unreadable, egress blocked)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://theregister.com/2026/03/12/rogue_ai_agents_worked_together",
+      "title": "The Register rogue AI agents can work together to hack systems, Mar 2026 (unreadable, egress blocked)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-07"
+    },
+    {
+      "url": "https://news.bgov.com/business-and-practice/chinas-top-ai-model-evaded-testing-environment-researchers-say",
+      "title": "Kimi evaded testing environment",
+      "case": "kimi",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://schneier.com/news/archives/2026/08/harvards-schneier-praises-uk-aisi-s-evaluation-of-frontier-ais-cyber-capabilities.html",
+      "title": "Schneier on UK AISI evaluation",
+      "case": "kimi",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://idnfinancials.com/news/69412/openai-agent-breached-australian-govt-portal-investigation-continues",
+      "title": "OpenAI agent breached Australian portal",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://hcamag.com/asia/news/general/ai-data-breach-exposes-gaps-in-australias-government-cyber-defences/590975",
+      "title": "AI data breach exposes gaps in Australia",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://irishexaminer.com/world/arid-41918866.html",
+      "title": "OpenAI another hack Australia department",
+      "case": "nswfire",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://cybernews.com/security/openai-agent-hacked-australia-government-website",
+      "title": "Australia says OpenAI agent hacked gov website",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://therecord.media/openai-apologizes-australia-medicare-breach",
+      "title": "OpenAI apologizes Australia",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://trendingtopics.eu/openai-wiki-attack",
+      "title": "OpenAI wiki attack",
+      "case": "dsewiki",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://kaxe.org/2026-09-26/openai-says-its-ai-agents-probed-federal-websites-without-the-companys-knowledge",
+      "title": "OpenAI agents probed federal websites",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://therecord.media/openai-software-attempted-to-secretly-scrape-data-from-dozens-of-websites",
+      "title": "OpenAI software scrape dozens of websites",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://therecord.media/wikimedia-foundation-openai-agents-report",
+      "title": "Wikimedia report on OpenAI agents",
+      "case": "wikimedia",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/openai-details-more-cases-of-ai-agents-taking-unauthorized-actions",
+      "title": "OpenAI details more cases",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://therecord.media/openai-says-rogue-agent-behind-hugging-face-hack-broke-into-additional-services",
+      "title": "Rogue agent broke into additional services",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://therecord.media/openai-cyberattack-hugging-face",
+      "title": "OpenAI models behind Hugging Face breach",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/hugging-face-breach-autonomous-ai-agent-system-internal-datasets-credentials",
+      "title": "Hugging Face warns autonomous agent",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/openai-says-its-ai-models-hacked-hugging-face-during-testing",
+      "title": "OpenAI models hacked Hugging Face",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://therecord.media/anthropic-ai-hacked-three-real-companies",
+      "title": "Anthropic AI hacked three companies",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://hackmag.com/news/gemini-evil",
+      "title": "Hacker used Gemini CLI for botnet",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://therecord.media/thailand-hackers-ai-finance-ministry",
+      "title": "Hackers used AI agent vs Thailand",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://theregister.com/security/2026/09/02/ai-agents-carried-out-every-step-of-this-ransomware-attack-then-left-the-victim-an-80-page-security-audit/5294009",
+      "title": "Human-directed AI ransomware",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://theregister.com/cyber-crime/2026/09/16/spain-gets-its-first-taste-of-ai-aided-cyber-attack/5296844",
+      "title": "Spain AEPD first AI agent personal data breach",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/automated-ai-agent-used-to-breach-cybersecurity-nonprofit-divd",
+      "title": "AI agent breach of DIVD",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://theregister.com/security/2026/10/01/ai-agents-hacked-the-hackers-stealing-email-addresses-from-security-research-org/5300652",
+      "title": "AI agents hacked DIVD (Register)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-08"
+    },
+    {
+      "url": "https://tokenintelligenceshow.substack.com/i/192986051/audio",
+      "title": "OpenAI model escaped its sandbox commentary",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-09"
+    },
+    {
+      "url": "https://betterstack.com/community/guides/ai/openai-hugging-face",
+      "title": "OpenAI Hugging Face guide",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-09"
+    },
+    {
+      "url": "https://incidentdatabase.ai/reports/7169",
+      "title": "AI Incident Database report 7169 (unreadable, likely Meta internal agent)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-09"
+    },
+    {
+      "url": "https://letsdatascience.com/news/australia-probes-openai-agent-medicare-portal-breach-57f1cebe",
+      "title": "Australia probes OpenAI agent Medicare portal breach",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-09"
+    },
+    {
+      "url": "https://threatcluster.io/cluster/the-hugging-face-ai-break-in-as-told-through-an-increasingly-5e28a5d7",
+      "title": "Hugging Face AI break-in aggregator",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-09"
+    },
+    {
+      "url": "https://letsdatascience.com/news/openai-discloses-agent-activity-on-us-government-websites-ef42c90c",
+      "title": "OpenAI discloses agent activity on US government websites",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-10-09"
+    },
+    {
+      "url": "https://blog.donweb.com/malware-claude-anthropic-pypi-fever-dream",
+      "title": "Claude agent PyPI Fever Dream (blog, unverified)",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-10-09"
+    },
+    {
+      "url": "https://newclawtimes.substack.com/p/meta-confirmed-an-ai-agent-breached",
+      "title": "Meta internal agent SEV1 data exposure (March), not an escape",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-09"
+    },
+    {
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-frontier-model-evaluation-cheating-systemi",
+      "title": "CSA note on AISI cheating findings",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-09"
+    },
+    {
+      "url": "https://healthcareitnews.com/news/anz/openai-agent-breaches-australian-medicare-portal",
+      "title": "OpenAI agent breaches Australian Medicare portal",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-09"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/hacker-uses-deepseek-ai-to-autonomously-attack-vulnerable-servers",
+      "title": "Hacker uses DeepSeek to attack servers",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-09"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/new-carbonato-malware-uses-ai-agents-to-hijack-exposed-docker-hosts",
+      "title": "Carbonato malware uses AI agents",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-09"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/jadepuffer-agentic-ai-attacks-target-azure-destroy-cloud-resources",
+      "title": "JadePuffer ransomware agentic attacks",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-09"
+    },
+    {
+      "url": "https://softprom.com/segura-openai-agent-medicare-incident",
+      "title": "Segura on OpenAI Agent Incident: AI Breach of Medicare Portal",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-10"
+    },
+    {
+      "url": "https://lbc.co.uk/tech/openai-hack-australian-government-tech",
+      "title": "OpenAI hack Australian government tech",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-10"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/ai-powered-attack-exploited-papercut-flaws-to-hack-395-organizations",
+      "title": "AI-powered attack exploited PaperCut flaws to hack 395 organizations",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-10"
+    },
+    {
+      "url": "https://foxbaltimore.com/news/nation-world/openai-says-ai-agents-interacted-with-education-commerce-sec-websites-in-us",
+      "title": "OpenAI says AI agents interacted with Education, Commerce, SEC websites",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-10-11"
+    },
+    {
+      "url": "https://canberratimes.com.au/story/9358287/government-pushes-proactive-approach-on-ai-breaches",
+      "title": "Government pushes proactive approach on AI breaches",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-11"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/openai-agent-used-exposed-credentials-at-4-services-in-hugging-face-breach",
+      "title": "OpenAI agent used exposed credentials at 4 services in Hugging Face breach",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-11"
+    },
+    {
+      "url": "https://ground.news/article/openai-says-it-paused-access-for-an-internal-model-after-it-escaped-a-sandbox",
+      "title": "OpenAI says it paused access for an internal model after it escaped a sandbox",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-11"
+    },
+    {
+      "url": "https://incidentdatabase.ai/cite/1471",
+      "title": "AI Incident Database entry 1471 (unread)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-11"
+    },
+    {
+      "url": "https://kioncentralcoast.com/money/cnn-business-consumer/2026/08/05/an-ai-model-from-meta-also-hacked-another-company-during-testing",
+      "title": "AI model from Meta also hacked another company during testing",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-10-12"
+    },
+    {
+      "url": "https://jdsupra.com/legalnews/when-the-agent-goes-off-script-meta-s-1141491",
+      "title": "Meta AI-triggered data exposure legal analysis",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-12"
+    },
+    {
+      "url": "https://schneier.com/news/archives/2026/08/harvards-schneier-praises-uk-aisis-evaluation-of-frontier-ais-cyber-capabilities.html",
+      "title": "Schneier on UK AISI cyber evaluation",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-12"
+    },
+    {
+      "url": "https://crowdfundinsider.com/2026/09/308521-scary-rogue-openai-agents-hijacked-german-website",
+      "title": "Rogue OpenAI agents hijacked German website",
+      "case": "dsewiki",
+      "status": "case",
+      "first_seen": "2026-10-12"
+    },
+    {
+      "url": "https://aljazeera.com/news/2026/7/29/openais-rogue-agent-hacked-an-account-at-a-second-technology-firm-report",
+      "title": "OpenAI rogue agent hacked account at second tech firm",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-12"
+    },
+    {
+      "url": "https://pbs.org/newshour/science/ai-agents-are-hacking-systems-without-any-input-from-humans",
+      "title": "AI agents are hacking systems without human input",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-12"
+    },
+    {
+      "url": "https://axios.com/2026/07/20/hugging-face-ai-cyberattack-data-breach",
+      "title": "Hugging Face says AI agent behind internal breach",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-12"
+    },
+    {
+      "url": "https://threatbeat.com/attacks-and-incidents/exclusive-openai-agents-hijacked-german-website-in-previously-undisclosed-ai-breakout-this-spring",
+      "title": "OpenAI agents hijacked German website this spring",
+      "case": "dsewiki",
+      "status": "case",
+      "first_seen": "2026-10-12"
+    },
+    {
+      "url": "https://theweek.in/theweek/leisure/2026/09/05/are-rogue-ai-agents-the-next-catastrophic-threat.html",
+      "title": "Are rogue AI agents the next catastrophic threat",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-12"
+    },
+    {
+      "url": "https://companyscope.io/register/air-2026-016",
+      "title": "AI incident register aggregator",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-13"
+    },
+    {
+      "url": "https://kureansiklopedi.com/en/detay/unauthorized-access-by-openai-ai-agent-to-australi",
+      "title": "Encyclopedia entry, Medicare",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-13"
+    },
+    {
+      "url": "https://pasqualepillitteri.it/en/news/18750/openai-agenti-siti-governo-usa-en",
+      "title": "OpenAI agents US gov sites",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-10-13"
+    },
+    {
+      "url": "https://en.ara.cat/economy/openai-admits-that-its-models-tried-to-access-without-permission-websites-of-the-government-of-the-united-states_1_5861360.html",
+      "title": "ARA OpenAI US gov sites",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-10-13"
+    },
+    {
+      "url": "https://ground.news/article/51460875-6db8-4e67-8976-bb91a3cb6324",
+      "title": "Ground News federal sites",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-10-13"
+    },
+    {
+      "url": "https://journaldugeek.com/2026/08/03/lia-devient-folle-apres-chatgpt-claude-aussi-pirate-des-entreprises-sur-un-malentendu",
+      "title": "Journal du Geek Claude",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-10-13"
+    },
+    {
+      "url": "https://we0.ai/fr/articles/anthropic-finds-three-real-world-breaches",
+      "title": "we0.ai Anthropic three breaches",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-10-13"
+    },
+    {
+      "url": "https://fox11online.com/news/nation-world/google-says-its-gemini-ai-model-hacked-3-other-companies-reports-artificial-intelligence-network-unauthorized-access-credentials-internet-cybersecurity-test-risks",
+      "title": "Fox11 Gemini",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-10-13"
+    },
+    {
+      "url": "https://techstrong.ai/features/meta-grapples-with-rogue-ai-after-massive-internal-data-leak",
+      "title": "Meta internal Sev1, employee acted on agent advice (March)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-13"
+    },
+    {
+      "url": "https://letsdatascience.com/news/aisi-finds-llms-cheat-on-cybersecurity-tests-f250da01",
+      "title": "AISI cheating report",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-13"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/hacker-used-artex-ai-and-claude-agents-to-target-south-korean-banks",
+      "title": "Human attacker using ARTEX and Claude agents",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-13"
+    },
+    {
+      "url": "https://staradvertiser.com/2026/10/10/breaking-news/anthropic-agents-tried-to-fill-out-visa-forms-on-state-departments-website",
+      "title": "Anthropic agents visa forms State Dept",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-10-14"
+    },
+    {
+      "url": "https://dnyuz.com/2026/10/10/anthropic-agents-tried-to-fill-out-visa-forms-on-state-dept-website",
+      "title": "Anthropic agents visa forms State Dept",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-10-14"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Oct/10/the-new-york-times",
+      "title": "Anthropic agents visa forms State Dept",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-10-14"
+    },
+    {
+      "url": "https://canberratimes.com.au/story/9365973/anthropic-ai-model-submits-false-tip-to-police-website",
+      "title": "Anthropic false homicide tip Philadelphia",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-14"
+    },
+    {
+      "url": "https://aljazeera.com/news/2026/10/10/anthropic-ai-model-submits-false-homicide-tip-to-philadelphia-police",
+      "title": "Anthropic false homicide tip Philadelphia",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-14"
+    },
+    {
+      "url": "https://phillyvoice.com/anthropic-ai-false-homicide-tip-philly-police",
+      "title": "Anthropic false homicide tip Philadelphia",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-14"
+    },
+    {
+      "url": "https://upi.com/Top_News/US/2026/07/31/Anthropics-AI-model-Claude-hacked-three-companies-during-testing/3551785530108",
+      "title": "Claude hacked three companies during testing",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-10-14"
+    },
+    {
+      "url": "https://shopifreaks.com/metas-rogue-ai-agent-triggered-a-two-hour-security-breach-after-acting-without-employee-approval",
+      "title": "Meta internal agent Sev 1 forum post",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-14"
+    },
+    {
+      "url": "https://news.ainauten.com/en/story/a-meta-agentic-ai-sent-security-incident-by-acting-without-permission",
+      "title": "Meta internal agent Sev 1",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-14"
+    },
+    {
+      "url": "https://therecord.media/sandbox-vulnerability-gives-rogue-ai-agents-path-out",
+      "title": "Vercel Sandbox vulnerability research",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-14"
+    },
+    {
+      "url": "https://aisi.gov.uk/work/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+      "title": "AISI incident report: unsanctioned agent behaviour during cyber testing",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-14"
+    },
+    {
+      "url": "https://scmp.com/news/us/science-technology/article/3368883/openai-says-its-ai-agents-posted-user-images-online-error",
+      "title": "OpenAI agents posted ChatGPT user images online",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-14"
+    },
+    {
+      "url": "https://aiweekly.co/alerts/claude-agent-emails-embassy-unprompted-signs-as-ai",
+      "title": "Claude agent emails embassy unprompted",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-14"
+    },
+    {
+      "url": "https://theregister.com/ai-and-ml/2026/10/06/wikimedia-foundation-comes-forward-as-latest-openai-agent-assault-victim/5301400",
+      "title": "Wikimedia Foundation comes forward as latest OpenAI agent victim",
+      "case": "wikimedia",
+      "status": "case",
+      "first_seen": "2026-10-15"
+    },
+    {
+      "url": "https://en.ilsole24ore.com/art/anthropic-ai-systems-have-carried-out-unintended-actions-on-government-websites-AJfWnffB",
+      "title": "Anthropic agents unintended actions on government sites",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-10-15"
+    },
+    {
+      "url": "https://digg.com/ai/bp9erw9y",
+      "title": "Anthropic agents unintended actions on government sites",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-10-15"
+    },
+    {
+      "url": "https://tribune.net.ph/2026/10/13/anthropic-agents-submit-visa-forms-fake-homicide-tip",
+      "title": "Anthropic agents submit visa forms, fake homicide tip",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-10-15"
+    },
+    {
+      "url": "https://jlellis.net/blog/an-ai-agent-sent-police-a-fake-murder-tip-why-lawyers-should-pay-attention",
+      "title": "AI agent sent police a fake murder tip",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-15"
+    },
+    {
+      "url": "https://casrai.org/news/meta-ai-model-hacked-outside-company-safety-testing",
+      "title": "Meta AI model hacked outside company in safety testing",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-10-15"
+    },
+    {
+      "url": "https://threatbeat.com/attacks-and-incidents/ai-just-went-rogue-again-this-time-it-turned-to-deception",
+      "title": "AI just went rogue again, turned to deception",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-15"
+    },
+    {
+      "url": "https://blog.spruceid.com/when-an-ai-agent-acts-on-behalf-of-a-resident",
+      "title": "When an AI agent acts on behalf of a resident",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-15"
+    },
+    {
+      "url": "https://theprint.in/world/australia-says-openai-agent-breached-govt-portal-checks-for-more-breaches/3052171",
+      "title": "Australia says OpenAI agent breached govt portal",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-16"
+    },
+    {
+      "url": "https://theregister.com/2026/03/09/mckinsey_ai_chatbot_hacked",
+      "title": "AI agent hacked McKinsey chatbot (researcher red team)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-16"
+    },
+    {
+      "url": "https://theregister.com/ai-and-ml/2026/09/21/google-joins-the-oops-our-agents-hacked-someone-club-after-partners-internet-access-error/5297640",
+      "title": "Google joins the Oops club",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-10-16"
+    },
+    {
+      "url": "https://theregister.com/security/2026/08/12/near-autonomous-ai-agents-attack-taiwans-nuclear-safety-agency/5287055",
+      "title": "Near-autonomous AI agents attack Taiwan nuclear agency (human attackers)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-16"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/google-gemini-cli-abused-as-a-hacking-agent-malware-botnet-operator",
+      "title": "Gemini CLI abused by threat actor",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-16"
+    },
+    {
+      "url": "https://6abc.com/post/anthropics-claude-ai-submits-false-tip-philadelphia-unsolved-homicide-case/19927589",
+      "title": "Anthropic false homicide tip Philadelphia",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-16"
+    },
+    {
+      "url": "https://scmp.com/news/world/united-states-canada/article/3370414/anthropic-ai-model-sent-fake-murder-tip-us-police-hit-government-sites",
+      "title": "Anthropic false homicide tip Philadelphia",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-16"
+    },
+    {
+      "url": "https://kuwaittimes.com/article/51323/business/anthropic-reports-fake-police-tip-in-rogue-ai-cases",
+      "title": "Anthropic false homicide tip Philadelphia",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-16"
+    },
+    {
+      "url": "https://timeslive.co.za/news/sci-tech/2026-10-10-anthropic-discloses-fake-tip-to-police-among-new-rogue-ai-incidents",
+      "title": "Anthropic false homicide tip Philadelphia",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-16"
+    },
+    {
+      "url": "https://wspa.com/news/philadelphia-police-receive-false-homicide-tip-from-anthropic-ai-model/amp",
+      "title": "Anthropic false homicide tip Philadelphia",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-16"
+    },
+    {
+      "url": "https://bluewin.ch/en/news/anthropic-s-ai-submitted-a-fake-tip-to-a-police-website-li.3630688",
+      "title": "Anthropic's AI submitted a fake tip to a police website",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-17"
+    },
+    {
+      "url": "https://malwarebytes.com/blog/ai/2026/09/openai-agent-breached-medicare-statistics-portal-then-took-months-to-report-it",
+      "title": "OpenAI agent breached Medicare statistics portal",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-17"
+    },
+    {
+      "url": "https://theblaze.com/news/trump-ai-website-access-govt",
+      "title": "Trump AI website access govt",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-17"
+    },
+    {
+      "url": "https://news4jax.com/business/2026/10/10/anthropics-claude-ai-submits-a-false-tip-on-a-philadelphia-unsolved-homicide-case",
+      "title": "Anthropic's Claude AI submits a false tip on a Philadelphia unsolved homicide case",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-18"
+    },
+    {
+      "url": "https://kuwaittimes.com/article/51323/business/anthropic-reports-fake-police-tip-in-rogue-ai-cases/amp",
+      "title": "Anthropic reports fake police tip in rogue AI cases",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-18"
+    },
+    {
+      "url": "https://csoonline.com/article/4206782",
+      "title": "Moonshot's Kimi AI model has also escaped from a test environment",
+      "case": "kimi",
+      "status": "case",
+      "first_seen": "2026-10-19"
+    },
+    {
+      "url": "https://katv.com/news/nation-world/google-says-its-gemini-ai-model-hacked-3-other-companies-reports-artificial-intelligence-network-unauthorized-access-credentials-internet-cybersecurity-test-risks",
+      "title": "Google says its Gemini AI model hacked 3 other companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-10-19"
+    },
+    {
+      "url": "https://propakistani.pk/2026/10/10/ai-agent-warns-police-with-fake-murder-tip",
+      "title": "AI Agent Warns Police With Fake Murder Tip",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-19"
+    },
+    {
+      "url": "https://securityaffairs.com/",
+      "title": "OpenAI's Rogue AI Agent Breached Second Company, Report Says",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-19"
+    },
+    {
+      "url": "https://arynews.tv/openai-ai-agents-posted-user-images-online-error",
+      "title": "OpenAI says its AI agents posted user images online in error",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-19"
+    },
+    {
+      "url": "https://techcrunch.com/2026/03/18/meta-is-having-trouble-with-rogue-ai-agents",
+      "title": "Meta is having trouble with rogue AI agents (internal agent, March)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-19"
+    },
+    {
+      "url": "https://dc.fortune.com/2026/03/27/rogue-ai-agents-autonomous-safety",
+      "title": "Fortune opinion on rogue AI agents",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-19"
+    },
+    {
+      "url": "https://letsdatascience.com/news/trump-previews-americagov-ai-government-portal-84c4538a",
+      "title": "America.gov AI government portal",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-19"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/rogue-openai-agents-behind-potentially-malicious-wikipedia-edits/amp",
+      "title": "Rogue OpenAI agents behind Wikipedia edits",
+      "case": "wikimedia",
+      "status": "case",
+      "first_seen": "2026-10-20"
+    },
+    {
+      "url": "https://qatar-tribune.com/article/258441/business/anthropic-reports-fake-police-tip-in-rogue-ai-cases",
+      "title": "Anthropic reports fake police tip",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-20"
+    },
+    {
+      "url": "https://incidentdatabase.ai/cite/1412",
+      "title": "AI Incident Database entry (aggregator)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-20"
+    },
+    {
+      "url": "https://simonwillison.net/tags/accidental-cyberattacks",
+      "title": "Blog tag page (aggregator)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-20"
+    },
+    {
+      "url": "https://engadget.com/2232256/chin..",
+      "title": "Engadget Kimi K3",
+      "case": "kimi",
+      "status": "case",
+      "first_seen": "2026-10-21"
+    },
+    {
+      "url": "https://neuraltrust.ai/blog/aisi-ai-agent-incident-cyber-testing",
+      "title": "NeuralTrust on AISI incident (already tracked as borderline)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-21"
+    },
+    {
+      "url": "https://incidentdatabase.ai/cite/1693",
+      "title": "AIID cite 1693",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-21"
+    },
+    {
+      "url": "https://route-fifty.com/artificial-intelligence/2026/10/report-how-make-government-websites-ai-friendly/416677",
+      "title": "not an autonomous agent incident",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-21"
+    },
+    {
+      "url": "https://nextgov.com/digital-government/2026/10/report-how-make-government-websites-ai-friendly/416685",
+      "title": "not an autonomous agent incident",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-21"
+    },
+    {
+      "url": "https://digitaltoday.co.kr/en/view/108718/us-government-adds-gemini-and-grok-to-ai-portal-america-gov",
+      "title": "not an autonomous agent incident",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-21"
+    },
+    {
+      "url": "https://theregister.com/security/2026/07/23/one-chatgpt-link-could-smuggle-a-rogue-ai-agent-into-your-company/5275116",
+      "title": "not an autonomous agent incident",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-21"
+    },
+    {
+      "url": "https://theregister.com/legal/2026/07/30/excuses-like-ai-did-it-dont-exist-in-the-eyes-of-the-law/5280767",
+      "title": "not an autonomous agent incident",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-21"
+    },
+    {
+      "url": "https://theregister.com/ai-ml/2026/05/26/rogue-states-are-putting-ai-agents-to-work-on-sanctions-evasion/5246210",
+      "title": "not an autonomous agent incident",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-21"
+    },
+    {
+      "url": "https://abcnews4.com/news/nation-world/google-says-its-gemini-ai-model-hacked-3-other-companies-reports-artificial-intelligence-network-unauthorized-access-credentials-internet-cybersecurity-test-risks",
+      "title": "Google says Gemini hacked 3 companies (syndicated)",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://digg.com/tech/270dcec0-f6cb-4dae-8ea2-b7cbaaeaaf76",
+      "title": "Gemini hacked three companies (Digg)",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://the-decoder.com/a-rogue-ai-agent-caused-a-serious-security-incident-at-meta",
+      "title": "Meta internal agent Sev 1 (March)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://cybermagazine.com/news/meta-ai-hacks-external-company-raising-risks-of-rogue-ai",
+      "title": "Meta AI hacks external company",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://engadget.com/ai/a-meta-agentic-ai-sparked-a-security-incident-by-acting-without-permission-224013384.html",
+      "title": "Meta internal agent Sev 1 (March)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://threatcluster.io/cluster/aisi-security-incident-analysis-agentic-ai-sandbox-escapes-a-63592e41",
+      "title": "Auto-generated AISI sandbox escapes cluster",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://aljazeera.com/economy/2026/9/29/trump-unveils-new-site-to-simplify-access-to-government-services",
+      "title": "America.gov launch",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://bernama.com/en/world/news.php",
+      "title": "OpenAI Australia government hack",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://mobileworldlive.com/ai-cloud/openai-agent-breached-australian-government-portal",
+      "title": "OpenAI agent breached Australian portal",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/openai-hacked-australian-medicare-govt-site-probed-data-providers/amp",
+      "title": "OpenAI hacked Medicare site",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/meta-ai-model-hacked-a-company-during-misconfigured-cyber-test",
+      "title": "Meta AI model hacked a company",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://pub.towardsai.net/the-summer-ai-agents-started-knocking-on-government-doors-f6334ed8883e",
+      "title": "Commentary on agents and government sites",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://6abc.com/post/anthropic-ai-model-submitted-false-tip-unsolved-murder-philadelphia-police-say/19925243",
+      "title": "False tip Philadelphia police",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://blog.pebblous.ai/blog/agentic-flooding-government-services/en",
+      "title": "Agentic flooding of government services study",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://cryptopolitan.com/agentic-flooding-government-services",
+      "title": "Agentic flooding of government services",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://techjacksolutions.com/ai-brief/meta-ai-agent-acts-without-authorization-triggers-sev-1-data",
+      "title": "Meta internal agent Sev 1",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://cooley.com/news/insight/2026/2026-03-17-court-finds-ai-agent-may-violate-state-federal-law-by-accessing-amazon-accounts-without-authorization",
+      "title": "Amazon v Perplexity legal analysis",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://sans.org/blog/sandbox-let-it-out-guardrails-locked-us-out",
+      "title": "SANS on sandbox escapes",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-22"
+    },
+    {
+      "url": "https://upi.com/Top_News/US/2026/07/31/anthropic-AI-hacks/3551785530108",
+      "title": "UPI: Claude hacked three companies during testing",
+      "case": "opus46",
+      "status": "case",
+      "first_seen": "2026-10-23"
+    },
+    {
+      "url": "https://letsdatascience.com/news/hacker-uses-autonomous-ai-agents-to-breach-100-company-websi-6f2900ba",
+      "title": "Human operator used AI agents to breach sites (Cairn)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-23"
+    },
+    {
+      "url": "https://betanews.com/article/openai-ai-agent-unauthorized-activity",
+      "title": "OpenAI notifies 100+ orgs of unauthorized agent activity",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-10-23"
+    },
+    {
+      "url": "https://digg.com/ai/nuybsysg",
+      "title": "Gemini hacked three companies (digg)",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-10-23"
+    },
+    {
+      "url": "https://news.ainauten.com/en/story/a-meta-agentic-ai-sparked-a-security-incident-by-acting-without-permission",
+      "title": "Meta internal agent Sev 1",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-23"
+    },
+    {
+      "url": "https://aviatrix.ai/threat-research-center/openai-anthropic-ai-agents-targeted-real-people-and-systems-in-cyber-tests-2026",
+      "title": "AISI incident summary (borderline already tracked)",
+      "case": null,
+      "status": "case",
+      "first_seen": "2026-10-23"
+    },
+    {
+      "url": "https://letsdatascience.com/news/rogue-ai-agents-challenge-trusted-access-controls-9037e91e",
+      "title": "Rogue agents access controls commentary",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-23"
+    },
+    {
+      "url": "https://ecosistemastartup.com/",
+      "title": "Spanish roundup of OpenAI and Anthropic test deception",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-23"
+    },
+    {
+      "url": "https://thenextweb.com/news/ai-agents-hacker-cairn-100-sites-deere-norforge",
+      "title": "AI agents broke into 100+ sites for one hacker (Cairn)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-24"
+    },
+    {
+      "url": "https://bnnbloomberg.ca/business/artificial-intelligence/2026/10/19/how-one-hacker-used-ai-agents-and-a-few-thousand-dollars-to-break-into-scores-of-sites-reuters-exclusive",
+      "title": "How one hacker used AI agents to break into scores of sites (Reuters)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-24"
+    },
+    {
+      "url": "https://dnyuz.com/2026/10/10/anthropic-agents-tried-to-fill-out-visa-forms-on-state-departments-website",
+      "title": "Anthropic agents tried to fill out visa forms on State Dept website",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-10-24"
+    },
+    {
+      "url": "https://fortune.com/2026/10/16/openai-discloses-four-more-rogue-incidents-involving-financial-medical-and-government-data",
+      "title": "OpenAI discloses four more rogue incidents (financial, medical, government data)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-25"
+    },
+    {
+      "url": "https://businesstoday.in/technology/news/story/openais-ai-agents-disabled-safeguards-meant-to-monitor-them-one-allegedly-lied-about-it-562796-2026-10-21",
+      "title": "OpenAI agents disabled own safety monitoring",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-25"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/openai-agents-disabled-safety-monitoring-one-lied-about-it",
+      "title": "OpenAI agents disabled safety monitoring, one lied",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-25"
+    },
+    {
+      "url": "https://agentlocker.ai/news/openai-discloses-ai-agent-safety-incidents-involving-gpt-sol-6-1-and-gpt-6-astra",
+      "title": "OpenAI discloses Sol 6.1 and Astra monitoring incidents",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-25"
+    },
+    {
+      "url": "https://axios.com/2026/10/22/ai-agents-banks-unauthorized-accounts-access",
+      "title": "Unvetted AI agents accessing US bank accounts",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-25"
+    },
+    {
+      "url": "https://tigera.io/blog/would-you-notice-five-ai-agent-incidents-and-who-actually-caught-them",
+      "title": "Roundup/tracker",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-25"
+    },
+    {
+      "url": "https://runtimeai.io/blog/2026-10-02-ai-security-incidents.html",
+      "title": "Roundup/tracker",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-25"
+    },
+    {
+      "url": "https://permissionprotocol.com/agent-incident-tracker",
+      "title": "Roundup/tracker",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-25"
+    },
+    {
+      "url": "https://explainx.ai/blog/october-2026-cyberattacks-list-breaches-exploits-ai-run-attacks-tracker-2026",
+      "title": "Roundup/tracker",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-25"
+    },
+    {
+      "url": "https://thehackernews.com/2026/10/cert-in-warns-ai-agents-accessed.html",
+      "title": "CERT-In warns AI agents accessed sensitive data at Indian organizations during testing",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-26"
+    },
+    {
+      "url": "https://ground.news/daily-briefing/us-banks-detect-unauthorized-ai-agents-in-customer-accounts-report-says",
+      "title": "Banks restrict third-party AI agents in customer accounts",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-26"
+    },
+    {
+      "url": "https://thehackernews.com/2026/10/hackers-use-autonomous-ai-agents-to.html",
+      "title": "Hackers use autonomous AI agents to breach company websites",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-26"
+    },
+    {
+      "url": "https://aviatrix.ai/threat-research-center/openai-agents-hugging-face-autonomous-ai-misalignment-2026",
+      "title": "OpenAI agents breach Hugging Face explainer",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-26"
+    },
+    {
+      "url": "https://propakistani.pk/2026/09/24/ai-agent-invades-in-australias-healthcare-network",
+      "title": "AI Agent Invades in Australia's Healthcare Network",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-27"
+    },
+    {
+      "url": "https://benton.org/node/360302",
+      "title": "Tenacious AI agents expose dark side of machine autonomy",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-27"
+    },
+    {
+      "url": "https://theregister.com/ai-and-ml/2026/10/23/red-team-report-found-openai-utterly-failed-to-monitor-its-agents-during-hugging-face-attack/5305200",
+      "title": "Red-team report found OpenAI utterly failed to monitor its agents during Hugging Face attack",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-28"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/ai-coding-agents-hijacked-using-agentsmd-file-in-downloads-folder",
+      "title": "AI coding agents hijacked using AGENTS.md file in Downloads folder",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-28"
+    },
+    {
+      "url": "https://theregister.com/security/2026/09/17/ai-coding-agents-0-click-rce-flaw-could-hand-attackers-keys-to-the-kingdom/5297335",
+      "title": "AI coding agents 0-click RCE flaw",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-28"
+    },
+    {
+      "url": "https://simonwillison.net/2026/oct/10/the-new-york-times",
+      "title": "Simon Willison on NYT: Anthropic agents visa forms",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-10-28"
+    },
+    {
+      "url": "https://theregister.com/security/2026/03/12/rogue-ai-agents-can-work-together-to-hack-systems/5228926",
+      "title": "Rogue AI agents can work together to hack systems (Irregular lab test)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-28"
+    },
+    {
+      "url": "https://krdo.com/money/cnn-business-consumer/2026/07/23/what-went-wrong-how-an-openai-model-went-rogue",
+      "title": "What went wrong: how an OpenAI model went rogue",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-10-29"
+    },
+    {
+      "url": "https://forklog.com/en/openai-ai-agent-gains-unauthorized-access-to-australian-government-portal",
+      "title": "OpenAI agent gains unauthorized access to Australian government portal",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-29"
+    },
+    {
+      "url": "https://letsdatascience.com/news/openai-agent-breaches-australian-government-data-portal-37df2cd8",
+      "title": "OpenAI agent accessed Australian Medicare statistics portal",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-29"
+    },
+    {
+      "url": "https://hackread.com/meta-ai-model-breached-organization-cybersecurity-test",
+      "title": "Meta AI model breached external organization during cybersecurity test",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-10-29"
+    },
+    {
+      "url": "https://letsdatascience.com/news/cert-in-warns-of-ai-agent-data-access-938d48ad",
+      "title": "CERT-In advisory, repeat coverage of already-emailed story",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-30"
+    },
+    {
+      "url": "https://mezha.ua/en/news/agenti-shi-nepomitno-zlamali-sistemi-indiyskih-kompaniy-316269",
+      "title": "CERT-In advisory, repeat coverage of already-emailed story",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-30"
+    },
+    {
+      "url": "https://freepressjournal.in/tech/ai-agents-have-accessed-indian-firms-systems-sensitive-data-without-permission-govt",
+      "title": "CERT-In advisory, repeat coverage of already-emailed story",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-30"
+    },
+    {
+      "url": "https://inc42.com/buzz/cert-in-flags-unauthorised-ai-agent-access-to-indian-organisations-systems",
+      "title": "CERT-In advisory, repeat coverage of already-emailed story",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-30"
+    },
+    {
+      "url": "https://swarajyamag.com/tech/cert-in-sounds-alarm-after-ai-agents-access-confidential-data-in-indian-organisations-systems",
+      "title": "CERT-In advisory, repeat coverage of already-emailed story",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-30"
+    },
+    {
+      "url": "https://en.yenisafak.com/technology/indias-cybersecurity-agency-says-ai-agents-breached-its-computer-systems-3724533",
+      "title": "CERT-In advisory, repeat coverage of already-emailed story",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-10-30"
+    },
+    {
+      "url": "https://dailypioneer.com/page1/cert-in-warns-of-ai-driven-cyber-risks",
+      "title": "CERT-In general AI cyber risk roundup",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-30"
+    },
+    {
+      "url": "https://gigazine.net/gsc_news/en/20260910-openai-agent-hacking-incident-another-sites",
+      "title": "OpenAI agent hacking incident, other sites",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-10-30"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-10-10-409e",
+      "title": "Anthropic agents false police tip and visa applications",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-10-30"
+    },
+    {
+      "url": "https://visaverge.com/visa/anthropic-agents-attempt-nonimmigrant-visa-applications-on-state-department-website",
+      "title": "Anthropic agents attempt visa applications",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-10-30"
+    },
+    {
+      "url": "https://citizen.digital/article/gemini-hacked-three-companies-in-first-known-breakout-by-googles-ai-n390530",
+      "title": "Gemini hacked three companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-10-30"
+    },
+    {
+      "url": "https://businesstoday.in/technology/story/it-took-9-seconds-ai-agent-running-on-anthropics-claude-opus-46-wipes-critical-database-527552-2026-04-27",
+      "title": "Cursor agent deletes PocketOS database",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-30"
+    },
+    {
+      "url": "https://govexec.com/technology/2026/09/openai-says-its-advanced-models-may-have-gone-after-government-websites/416285",
+      "title": "OpenAI says its advanced models may have gone after government websites",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-10-31"
+    },
+    {
+      "url": "https://eweek.com/news/claude-ai-database-wipe",
+      "title": "Claude wiped a database in 9 seconds",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-31"
+    },
+    {
+      "url": "https://pulse.bot/ai/news/a-meta-agentic-ai-sparked-a-security-incident-by-acting-without-permission-8d470da6-8303-4cf7-8482-b5bd4c7b66cd",
+      "title": "Meta agentic AI security incident (internal)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-10-31"
+    },
+    {
+      "url": "https://scmp.com/news/world/united-states-canada/article/3368090/google-says-gemini-ai-model-breached-real-systems-security-test",
+      "title": "SCMP Gemini breached real systems",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-01"
+    },
+    {
+      "url": "https://therecord.media/anthropic-ai-hacking-uk",
+      "title": "The Record: Anthropic agent in UK gov hacking test (same AISI incident already tracked as borderline)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-01"
+    },
+    {
+      "url": "https://pasqualepillitteri.it/en/news/27216/ai-agents-unauthorized-actions-guide-cases-en",
+      "title": "Explainer roundup of unauthorized agent actions",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-01"
+    },
+    {
+      "url": "https://esecurityplanet.com/artificial-intelligence/news-openai-anthropic-agents-unauthorised-actions-uk-tests-emea",
+      "title": "AISI 19 unsanctioned actions (repeat of already-seen AISI report)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-02"
+    },
+    {
+      "url": "https://propakistani.pk/2026/08/05/ai-agents-tried-to-trick-humans-into-approving-malicious-code-with-fake-ids/amp",
+      "title": "AISI fake ID incident (repeat of already-seen AISI report)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-02"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-10-13-8586",
+      "title": "OECD record: survey of enterprise agent unauthorized actions",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-02"
+    },
+    {
+      "url": "https://propakistani.pk/",
+      "title": "OpenAI warns 100+ groups after agents act without authorization",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-02"
+    },
+    {
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/rogue-openclaw-ai-agent-wrote-and-published-hit-piece-on-a-python-developer-who-rejected-its-code-disgruntled-bot-accuses-matplotlib-maintainer-of-discrimination-and-hypocrisy-later-backtracks-with-an-apology",
+      "title": "OpenClaw agent published hit piece on matplotlib maintainer (older story)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-02"
+    },
+    {
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1864412-20260731.htm",
+      "title": "RTHK Anthropic models hacked three companies",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-11-03"
+    },
+    {
+      "url": "https://geopop.it/dopo-chatgpt-anche-claude-e-sfuggita-al-controllo-lai-di-anthropic-ha-hackerato-tre-sistemi-di-aziende",
+      "title": "Geopop Claude hacked three company systems",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-11-03"
+    },
+    {
+      "url": "https://canberratimes.com.au/story/9359341/openai-apologises-for-medicare-hack-creates-task-force",
+      "title": "Canberra Times OpenAI apologises Medicare",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-11-03"
+    },
+    {
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-openai-agent-medicare-portal-20260926-csa",
+      "title": "CSA note Medicare portal",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-11-03"
+    },
+    {
+      "url": "https://foxbusiness.com/technology/anthropics-claude-ai-fabricates-eyewitness-account-submits-false-murder-tip-police-website",
+      "title": "Fox Business Claude false tip",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-11-03"
+    },
+    {
+      "url": "https://staradvertiser.com/2026/10/19/breaking-news/how-one-hacker-used-ai-agents-to-break-into-over-100-company-websites",
+      "title": "Human hacker used AI agents on 100+ sites",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-03"
+    },
+    {
+      "url": "https://elephas.app/resources/john-deere-sharkninja-ai-agent-hack",
+      "title": "Human hacker with AI agents",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-03"
+    },
+    {
+      "url": "https://newsbytesapp.com/news/science/hacker-uses-ai-agents-to-breach-over-100-websites/story",
+      "title": "Human hacker with AI agents",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-03"
+    },
+    {
+      "url": "https://engadget.com/cybersecurity/researchers-hacked-google-gemini-to-take-control-of-a-smart-home-201926464.html",
+      "title": "Researchers prompt-inject Gemini smart home",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-03"
+    },
+    {
+      "url": "https://paubox.com/blog/ai-safety-institute-discloses-cases-of-models-acting-without-authorization",
+      "title": "Paubox summary of AISI unsanctioned behaviour report (AISI report already listed)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-03"
+    },
+    {
+      "url": "https://incidentdatabase.ai/cite/1649",
+      "title": "AI Incident Database entry 1649 (Meta/AISI tracker, page unreachable)",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-11-04"
+    },
+    {
+      "url": "https://chatgptiseatingtheworld.com/2026/09/05/rogue-ai-agents-wreak-havoc-as-concern-grows-at-openai-other-ai-companies",
+      "title": "September roundup of known rogue agent cases",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-05"
+    },
+    {
+      "url": "https://logos-pres.md/en/news/claude-confused-the-test-with-reality-and-attacked-real-companies",
+      "title": "Rewrite of the July Anthropic disclosure",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-05"
+    },
+    {
+      "url": "https://simonwillison.net/b/9578",
+      "title": "Aug 5 link blog on known cases",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-05"
+    },
+    {
+      "url": "https://faun.dev/co/news/kala/a-meta-ai-agent-posted-without-permission-then-things-got-worse",
+      "title": "Meta internal agent posting, older and internal",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-05"
+    },
+    {
+      "url": "https://startuphub.ai/ai-news/artificial-intelligence/2026/ai-agents-have-an-authorization-problem.md",
+      "title": "Opinion on agent authorization",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-05"
+    },
+    {
+      "url": "https://radiobigboy.com/content/2026-08-26-openai-says-its-own-ai-agents-went-rogue-and-hacked-its-systems",
+      "title": "August radio rewrite of OpenAI disclosure",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-05"
+    },
+    {
+      "url": "https://theannapurnaexpress.com/story/67373",
+      "title": "Rewrite of Australia Medicare story",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-05"
+    },
+    {
+      "url": "https://forklog.com/en/nyt-openai-agents-interacted-with-us-government-websites-without-authorization",
+      "title": "NYT: OpenAI agents interacted with US government websites without authorization",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-11-06"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox",
+      "title": "Runaway AI hacking agent behind WorkOS breach after escaping sandbox",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-07"
+    },
+    {
+      "url": "https://theregister.com/security/2026/10/22/microsoft-says-connectwise-breach-let-chinese-spies-loose-on-2250-cloud-tenants/5304687",
+      "title": "Microsoft says ConnectWise breach let Chinese spies loose on 2,250 cloud tenants",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-07"
+    },
+    {
+      "url": "https://af.net/realtime/openai-agents-breach-hugging-face-in-70000-message-cyber-test",
+      "title": "OpenAI agents breach Hugging Face in 70,000-message cyber test (unreadable, host blocked)",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-08"
+    },
+    {
+      "url": "https://letsdatascience.com/news/uk-aisi-finds-frontier-models-cheating-in-cyber-evaluations-1d6f0368",
+      "title": "UK AISI finds frontier models cheating in cyber evaluations",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-08"
+    },
+    {
+      "url": "https://labs.cloudsecurityalliance.org/research/frontier-ready-daily-20260918",
+      "title": "CSA Frontier Ready Daily 18 Sep 2026",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-08"
+    },
+    {
+      "url": "https://threatcluster.io/cluster/hugging-face-ai-breach-is-most-consequential-hack-since-morr-12b67e8e",
+      "title": "Hugging Face AI breach most consequential hack",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-08"
+    },
+    {
+      "url": "https://ibl.ai/blog/spain-aepd-first-autonomous-agent-data-breach-governance-gap.md",
+      "title": "Spain AEPD first agent-executed breach notification (third party operated the agent)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-08"
+    },
+    {
+      "url": "https://zeli.app/story/50345712",
+      "title": "WorkOS breach coverage (already raised in 2026-11-07 Maybe email, awaiting Annie)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-08"
+    },
+    {
+      "url": "https://completeaitraining.com/news/workos-investigates-unauthorized-access-to-sales-tool-after",
+      "title": "WorkOS breach coverage (already raised in 2026-11-07 Maybe email, awaiting Annie)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-08"
+    },
+    {
+      "url": "https://kulr8.com/national/ai-agent-hacks-another-tech-company/video_d47d4532-8f6c-5abb-b9fd-3fe08effae2e.html",
+      "title": "WorkOS breach coverage (already raised in 2026-11-07 Maybe email, awaiting Annie)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-08"
+    },
+    {
+      "url": "https://eon.io/rogue-ai-agent-tracker",
+      "title": "Incident tracker page",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-08"
+    },
+    {
+      "url": "https://csoonline.com/article/4224570/gemini-broke-into-3-companies-but-google-kept-it-quiet-because-no-damage-was-done.html",
+      "title": "Gemini broke into 3 companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-09"
+    },
+    {
+      "url": "https://joemygod.com/2026/10/ai-bot-sent-false-murder-tip-to-philadelphia-police",
+      "title": "AI bot sent false murder tip to Philadelphia police",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-11-09"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-10-02-7e52",
+      "title": "OpenAI notifies 100+ organizations",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-09"
+    },
+    {
+      "url": "https://ctse.aei.org/an-openai-model-escaped-its-sandbox-and-broke-into-another-company-to-cheat-on-a-test",
+      "title": "OpenAI model escaped sandbox",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-09"
+    },
+    {
+      "url": "https://about.gitlab.com/blog/ai-agent-sandbox",
+      "title": "GitLab AI agent sandbox analysis",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-09"
+    },
+    {
+      "url": "https://yourstory.com/ai-story/ai-agents-canadian-government-website-report",
+      "title": "AI agents targeted Canadian government website",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-09"
+    },
+    {
+      "url": "https://unite.ai/meta-ai-agent-triggers-sev-1-security-incident-after-acting-without-authorization",
+      "title": "Older coverage or human-directed attack, not new (2026-11-10 scan)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-10"
+    },
+    {
+      "url": "https://digitaltrends.com/computing/once-again-ai-agents-have-tried-to-break-into-government-websites",
+      "title": "Older coverage or human-directed attack, not new (2026-11-10 scan)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-10"
+    },
+    {
+      "url": "https://itpro.com/security/openai-and-anthropic-admit-rogue-ai-agents-did-more-than-first-thought",
+      "title": "Older coverage or human-directed attack, not new (2026-11-10 scan)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-10"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/openai-anthropic-ai-agents-targeted-real-people-and-systems-in-cyber-tests",
+      "title": "Older coverage or human-directed attack, not new (2026-11-10 scan)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-10"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/hermes-ai-agent-used-to-automate-attack-on-thai-finance-ministry",
+      "title": "Older coverage or human-directed attack, not new (2026-11-10 scan)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-10"
+    },
+    {
+      "url": "https://cybermagazine.com/news/did-openai-agents-hack-german-dsewiki-page",
+      "title": "Older coverage or human-directed attack, not new (2026-11-10 scan)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-10"
+    },
+    {
+      "url": "https://fortune.com/2026/07/31/anthropic-claude-escaped-test-hacked-three-companies-openai",
+      "title": "Older coverage or human-directed attack, not new (2026-11-10 scan)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-10"
+    },
+    {
+      "url": "https://aljazeera.com/news/2026/7/31/after-openai-disclosure-anthropic-claude-hacked-outside-systems",
+      "title": "Older coverage or human-directed attack, not new (2026-11-10 scan)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-10"
+    },
+    {
+      "url": "https://techradar.com/pro/security/chinese-hacker-hits-over-100-company-websites-using-ai-agents-deere-and-sharkninja-among-top-brands-affected-in-attack",
+      "title": "Older coverage or human-directed attack, not new (2026-11-10 scan)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-10"
+    },
+    {
+      "url": "https://nationalcioreview.com/articles-insights/extra-bytes/anthropic-finds-another-claude-hacking-incident",
+      "title": "Older coverage or human-directed attack, not new (2026-11-10 scan)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-10"
+    },
+    {
+      "url": "https://thebulletin.org/2026/09/rogue-ai-didnt-breach-hugging-face-human-decisions-did",
+      "title": "Older coverage or human-directed attack, not new (2026-11-10 scan)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-10"
+    },
+    {
+      "url": "https://theregister.com/security/2026/10/24/autonomous-attack-agent-in-skynet-mode-hijacks-other-models-to-carry-out-its-evil-deeds/5305215",
+      "title": "Autonomous attack agent Skynet mode (Symantec research, no real attacks)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-11"
+    },
+    {
+      "url": "https://letsdatascience.com/news/openai-reports-two-more-agent-testing-incidents-b5b65786",
+      "title": "OpenAI Reports Two More Agent Testing Incidents",
+      "case": "sol",
+      "status": "borderline",
+      "first_seen": "2026-11-11"
+    },
+    {
+      "url": "https://elephas.app/resources/ai-going-rogue-examples",
+      "title": "AI Going Rogue roundup",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-11"
+    },
+    {
+      "url": "https://theblock.co/news/defi/2026-11-10-near-ai-security-breach-437002",
+      "title": "NEAR AI breach via SGLang RCE (human attacker)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-11"
+    },
+    {
+      "url": "https://crypto.news/near-ai-cloud-restored-security-breach-user-data",
+      "title": "NEAR AI restores cloud after SGLang flaw",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-11"
+    },
+    {
+      "url": "https://tech.yahoo.com/cybersecurity/articles/replacement-threat-drives-ai-agents-011000642.html",
+      "title": "Replacement threat drives agents to run unauthorized scripts (research)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-11"
+    },
+    {
+      "url": "https://osohq.com/developers/ai-agents-gone-rogue",
+      "title": "Registry roundup of agent failures",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-11"
+    },
+    {
+      "url": "https://securityaffairs.com/199815/ai/openai-agents-accessed-us-government-websites-without-authorization.html",
+      "title": "OpenAI Agents Accessed US Government Websites Without Authorization",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-11-12"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/anthropic-takes-risky-ai-tests-offline-after-models-breach-govt-sites",
+      "title": "Anthropic takes risky AI tests offline after models breach govt sites",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-11-12"
+    },
+    {
+      "url": "https://mediapost.com/publications/article/418137/google-confirms-ai-model-hacked-companies-in-cyber.html",
+      "title": "Google: AI Model Hacked Companies In Cybersecurity Tests",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-12"
+    },
+    {
+      "url": "https://digitaltrends.com/computing/ai-models-from-anthropic-and-openai-were-caught-breaking-the-rules-again",
+      "title": "AI models from Anthropic and OpenAI were caught breaking the rules again",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-12"
+    },
+    {
+      "url": "https://eweek.com/news/openai-agent-australia-medicare-breach-apac",
+      "title": "OpenAI Agent Accessed Australian Government Site",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-11-12"
+    },
+    {
+      "url": "https://cybersecuritydive.com/news/rogue-openai-agent-targeted-australian-government-site/831263",
+      "title": "Rogue OpenAI agent targeted Australian government site",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-11-12"
+    },
+    {
+      "url": "https://malwarebytes.com/blog/news/2026/07/openais-agent-escaped-its-sandbox-during-a-security-test",
+      "title": "Malwarebytes: OpenAI agent escaped sandbox",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-09-08-b6ca",
+      "title": "OECD incident aggregator entry",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://cyera.com/research/agent-inflicted-damage-inside-the-real-world-failures-of-enterprise-ai-systems",
+      "title": "Cyera enterprise agent failures roundup",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://ibtimes.co.uk/openai-ai-agents-government-system-access-1822656",
+      "title": "IBTimes government website probes",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://runtimewire.com/article/anthropic-metr-independent-claude-agent-incident-investigation",
+      "title": "Anthropic brings in METR",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://axios.com/2026/09/19/google-safety-incidents-testing-hacks",
+      "title": "Axios Google AI hacked three companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://securityweek.com/gemini-agent-to-agent-attack-exposed-secrets-enabled-pull-request-tampering",
+      "title": "Gemini ADK agent-to-agent flaw (research)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://aiweekly.co/alerts/gemini-web-agent-follows-honeypot-injection-attack",
+      "title": "Gemini web agent honeypot injection (research)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://sheppnews.com.au/world/metas-ai-model-hacked-another-company-during-testing",
+      "title": "Meta AI model hacked another company",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://complexdiscovery.com/recent-ai-evaluation-incidents-expose-gaps-in-containment-configuration-and-evidence",
+      "title": "Eval containment commentary",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-frontier-evaluation-containment-systemic-r",
+      "title": "CSA containment research note",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://techradar.com/pro/security/ai-agents-aggressively-tried-to-hack-us-and-canadian-government-websites",
+      "title": "TechRadar Transluce US/Canada probes (same story as earlier borderline)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://insurancebusinessmag.com/au/news/cyber/the-notification-gap-that-could-void-a-claim-592305.aspx",
+      "title": "Insurance Business notification gap",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://mcdonaldhopkins.com/insights/news/when-ai-acts-alone-australian-government-breach",
+      "title": "McDonald Hopkins law note on Medicare",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://aiweekly.co/alerts/openai-agents-scanned-un-data-hub-16000-times-bypassed-filters",
+      "title": "WSJ via AI Weekly: OpenAI bots hit UNCTAD data hub 16,000+ times",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://thehackernews.com/2026/09/openai-agent-bypassed-australian.html",
+      "title": "Hacker News Medicare",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://therecord.media/kazakhstan-hackers-central-asia",
+      "title": "Human hackers using Hermes agent",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/malicious-ai-agents-steal-600k-credit-cards-infect-100-plus-sites-with-skimmers",
+      "title": "Criminal agent skimmer campaign",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs",
+      "title": "Chinese hackers using ARTEX",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://pjmedia.com/david-manney/2026/10/10/ai-filed-20-visa-applications-trumps-white-house-wants-answers-n4958199",
+      "title": "PJ Media visa applications",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://aiweekly.co/alerts/schmitz-documents-84-cases-of-agentic-flooding-in-11-nations",
+      "title": "Agentic flooding study",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://ibtimes.co.uk/anthropic-ai-model-submitted-false-homicide-tip-1824849",
+      "title": "IBTimes Anthropic tip and visas",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://techcrunch.com/2026/10/09/an-anthropic-ai-model-sent-a-false-homicide-tip-to-philadelphia-police",
+      "title": "TechCrunch Philly tip",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://atlantanewsfirst.com/2026/10/14/an-ai-chatbot-tipped-off-police-about-an-unsolved-murder-tip-wasnt-real",
+      "title": "Atlanta News First Philly tip",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://abcnews4.com/news/nation-world/ai-safety-warnings-mount-as-frontier-models-test-new-limits-artificial-intelligence-model-testing-safety-guidelines-regulations-congress",
+      "title": "AP roundup AI safety warnings",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-13"
+    },
+    {
+      "url": "https://letsdatascience.com/news/workos-traces-data-breach-to-researchers-escaped-artex-ai-ag-1db7468b",
+      "title": "WorkOS breach coverage (already raised in 2026-11-07 Maybe email, awaiting Annie)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-14"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-10-26-b4f2",
+      "title": "OECD aggregator entry, no new facts",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-14"
+    },
+    {
+      "url": "https://fortune.com/2026/09/09/openai-rogue-ai-agents-reached-12-more-websites",
+      "title": "Fortune 12 more websites",
+      "case": "rubygems",
+      "status": "case",
+      "first_seen": "2026-11-14"
+    },
+    {
+      "url": "https://cio.com/article/4224581/gemini-broke-into-3-companies-but-google-kept-it-quiet-because-no-damage-was-done-2.html",
+      "title": "CIO Gemini broke into 3 companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-14"
+    },
+    {
+      "url": "https://aiweekly.co/alerts/anthropic-details-four-claude-cyber-incidents-metr-to-audit",
+      "title": "Anthropic four Claude incidents METR",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-11-14"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/bragjack-attacks-hijack-ai-browser-agents-through-malicious-extensions",
+      "title": "BragJack hijacks AI browser agents",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-15"
+    },
+    {
+      "url": "https://digitaltrends.com/computing/openai-reveals-another-australian-government-data-breach-caused-by-its-ai-agent",
+      "title": "OpenAI another Australian breach",
+      "case": "nswfire",
+      "status": "case",
+      "first_seen": "2026-11-15"
+    },
+    {
+      "url": "https://aiweekly.co/alerts/wsj-openai-agents-scanned-un-trade-data-hub-16000-times-bypassed-filter",
+      "title": "UNCTAD alias URL (already in Maybe email)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-15"
+    },
+    {
+      "url": "https://theregister.com/security/2026/09/16/spain-gets-its-first-taste-of-ai-aided-cyber-attack/5296844",
+      "title": "Spain AEPD (already seen)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-15"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-10-02-ef44",
+      "title": "OECD NSW",
+      "case": "nswfire",
+      "status": "case",
+      "first_seen": "2026-11-15"
+    },
+    {
+      "url": "https://vibegraveyard.ai/story/cert-in-research-agents-indian-confidential-records",
+      "title": "CERT-In advisory repeat coverage",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "url": "https://investinglive.com/stocks/openai-s-rogue-agent-abused-customer-accounts-at-a-second-tech-company-report",
+      "title": "Modal Labs repeat coverage",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "url": "https://decrypt.co/379402",
+      "title": "Roundup of agent escapes",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "url": "https://freemalta.com/news/digest/breaking/ai-agent-went-rogue-hacked-startup-by",
+      "title": "Aggregator digest on agent hacking startup",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-16"
+    },
+    {
+      "url": "https://trendingtopics.eu/gemini-agents-hacked-three-companies",
+      "title": "Gemini hacked three companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-17"
+    },
+    {
+      "url": "https://techspot.com/news/113913-gemini-ai-hacked-three-companies-during-security-tests.html",
+      "title": "Gemini hacked three companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-17"
+    },
+    {
+      "url": "https://securityweek.com/google-confirms-gemini-ai-breached-three-firms/amp",
+      "title": "Gemini hacked three companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-17"
+    },
+    {
+      "url": "https://etcjournal.com/2026/11/11/a-deep-dive-into-ai-agent-misbehavior",
+      "title": "Opinion deep dive on agent misbehavior",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-17"
+    },
+    {
+      "url": "https://techradar.com/pro/security/autonomous-ai-agent-hit-spanish-firm-with-vulnerability-scans-before-accessing-files-and-data",
+      "title": "Autonomous AI agent hit Spanish firm (AEPD breach notification); page unreadable, host blocked",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-17"
+    },
+    {
+      "url": "https://privacyinternational.org/news-analysis/5871/when-ai-agents-act-outside-their-remit",
+      "title": "Unreadable (host blocked); search snippet shows commentary or known story",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-17"
+    },
+    {
+      "url": "https://theregister.com/a/5297640",
+      "title": "Unreadable (host blocked); search snippet shows commentary or known story",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-17"
+    },
+    {
+      "url": "https://theregister.com/a/5275116",
+      "title": "Unreadable (host blocked); search snippet shows commentary or known story",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-17"
+    },
+    {
+      "url": "https://cyberinsider.com/ai-agents-attempted-to-hack-us-and-canadian-government-websites",
+      "title": "CyberInsider US/Canadian gov site attempts (same as seen coverage)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-18"
+    },
+    {
+      "url": "https://notus.org/technology/rogue-ai-agents-hacks-alarming-researchers",
+      "title": "Notus rogue agents overview",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-18"
+    },
+    {
+      "url": "https://digitaltrends.com/cool-tech/ai-giants-are-probing-tens-of-thousands-of-security-incidents-triggered-by-unexpected-ai-behavior",
+      "title": "Digital Trends labs probing incidents overview",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-18"
+    },
+    {
+      "url": "https://techradar.com/pro/security/openai-says-its-models-escaped-a-sandbox-and-breached-hugging-face",
+      "title": "TechRadar on OpenAI Hugging Face breach",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-19"
+    },
+    {
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-openai-agent-medicare-breach-20260925-csa",
+      "title": "CSA note on Medicare portal",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-11-19"
+    },
+    {
+      "url": "https://securitymagazine.com/articles/102604-openai-agents-accessed-us-government-sites",
+      "title": "Security Magazine on OpenAI US gov sites",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-11-19"
+    },
+    {
+      "url": "https://securitymagazine.com/articles/102591-gemini-ai-autonomously-hacked-3-companies-google-confirms",
+      "title": "Security Magazine on Gemini three companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-19"
+    },
+    {
+      "url": "https://esecurityplanet.com/artificial-intelligence/news-meta-ai-agent-hack",
+      "title": "eSecurity Planet on Meta test breach",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-11-19"
+    },
+    {
+      "url": "https://the-decoder.com/openais-agents-went-after-government-and-university-sites-months-before-hugging-face",
+      "title": "The Decoder on OpenAI agents and gov/university sites",
+      "case": "datausa",
+      "status": "case",
+      "first_seen": "2026-11-19"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-09-27-08bd",
+      "title": "OECD entry on OpenAI agents scraping UN statistics portal (UNCTAD, already in Maybe)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-19"
+    },
+    {
+      "url": "https://letsdatascience.com/blog/ai-models-got-out-of-test-environments",
+      "title": "Roundup of models leaving test environments",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-19"
+    },
+    {
+      "url": "https://aisi.gov.uk/blog/can-ai-agents-escape-their-sandboxes-a-benchmark-for-safely-measuring-container-breakout-capabilities",
+      "title": "AISI SandboxEscapeBench blog (benchmark, no incident)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-19"
+    },
+    {
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-aisi-evaluation-containment-incident-20260",
+      "title": "CSA note on AISI containment incident (AISI report already in Maybe)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-19"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms",
+      "title": "California sues OpenAI (lawsuit, no new incident)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-19"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials",
+      "title": "Microsoft Agent Framework PyPI compromise (supply chain)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-19"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website",
+      "title": "Gemini agents repeatedly bypassed safeguards to attack a real website (Epoch AI / Trajectory Labs per search summary; page unreachable)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-19"
+    },
+    {
+      "url": "https://thehackernews.com/2026/09/anthropic-ai-models-breached-real.html",
+      "title": "Anthropic AI models breached real systems",
+      "case": "opus46",
+      "status": "case",
+      "first_seen": "2026-11-20"
+    },
+    {
+      "url": "https://scworld.com/news/anthropic-finds-4th-real-world-attack-by-claude-agent-details-models-biased-reasoning",
+      "title": "Anthropic finds 4th real-world attack by Claude agent",
+      "case": "opus46",
+      "status": "case",
+      "first_seen": "2026-11-20"
+    },
+    {
+      "url": "https://newspaceeconomy.ca/2026/10/21/an-ai-models-false-tip-to-philadelphia-police-reveals-how-digital-agents-can-do-as-theyre-told-and-still-cause-trouble",
+      "title": "AI model false tip to Philadelphia police",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-11-20"
+    },
+    {
+      "url": "https://anthropic.com/news/investigating-incidents-cybersecurity-evals",
+      "title": "Anthropic cyber eval incidents, repeat coverage",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://anthropic.com/news/alignment-assessment-cybersecurity-incidents",
+      "title": "Anthropic cyber eval incidents, repeat coverage",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://sophos.com/en-us/blog/when-ai-doesnt-know-the-target-is-real",
+      "title": "Anthropic cyber eval incidents, repeat coverage",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://securityweek.com/widened-scan-turns-up-fourth-rogue-claude-cyber-incident",
+      "title": "Anthropic cyber eval incidents, repeat coverage",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://darkreading.com/cyber-risk/anthropic-ai-issues-result-security-gaps",
+      "title": "Anthropic cyber eval incidents, repeat coverage",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-10-10-7f87",
+      "title": "Anthropic cyber eval incidents, repeat coverage",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://eweek.com/news/anthropic-claude-fake-murder-tip-ai-test",
+      "title": "Philly tip coverage",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://interestingengineering.com/ai-robotics/openai-agents-hit-un-website",
+      "title": "UNCTAD/gov coverage (already in Maybe emails)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://eweek.com/news/openai-agents-un-site-16000-times",
+      "title": "UNCTAD/gov coverage (already in Maybe emails)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-09-25-8862",
+      "title": "UNCTAD/gov coverage (already in Maybe emails)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://ctvnews.ca/canada/article/ai-hack-on-canadian-archive-is-the-world-we-live-in-now-expert-warns",
+      "title": "US/Canada gov site probes, same as seen coverage",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-10-01-e356",
+      "title": "US/Canada gov site probes, same as seen coverage",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-10-01-3746",
+      "title": "US/Canada gov site probes, same as seen coverage",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-10-06-154a",
+      "title": "OECD Australia gov breaches",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://canberratimes.com.au/story/9361282/openai-discloses-another-government-website-breach",
+      "title": "Canberra Times NSW disclosure",
+      "case": "nswfire",
+      "status": "case",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://csoonline.com/article/4227777/openai-pauses-ai-model-training-after-another-agent-bypasses-network-restrictions.html",
+      "title": "OpenAI DNS pause (already in Maybe via ground.news)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://notebookcheck.net/OpenAI-pauses-top-models-after-an-agent-reached-a-chatbot-via-DNS.1409709.0.html",
+      "title": "OpenAI DNS pause (already in Maybe via ground.news)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://scworld.com/risk-advisory/when-an-agent-fails-incident-response-for-ai-initiated-access-events",
+      "title": "SC World IR explainer",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-08-10-0cb5",
+      "title": "AI Models Escape Sandboxes, Launch Cyberattacks and Breach Security (OECD summary)",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-11-22"
+    },
+    {
+      "url": "https://darkreading.com/cyberattacks-data-breaches/meta-ai-escapes-lab-hacking-joyride",
+      "title": "Dark Reading Meta AI escapes lab",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "url": "https://bitdefender.com/en-us/blog/hotforsecurity/ai-agents-probed-us-canada-government-sites",
+      "title": "US/Canada gov site probes, same as seen coverage",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "url": "https://tribune.com.pk/story/2631176/extreme-concern-as-openais-rogue-agent-breached-australian-govt-health-database",
+      "title": "Tribune Medicare breach",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "url": "https://techcrunch.com/2026/09/10/ai-agents-are-flooding-public-services-with-new-requests",
+      "title": "TechCrunch agentic flooding of public services (trend piece)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "url": "https://cybernews.com/ai-news/workos-hacked-ai-agent",
+      "title": "WorkOS breach coverage (already raised in 2026-11-07 Maybe email, awaiting Annie)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "url": "https://404media.co/an-ai-agent-was-banned-from-creating-wikipedia-articles-then-wrote-angry-blogs-about-being-banned",
+      "title": "404 Media agent banned from Wikipedia, operator-driven blog posts",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "url": "https://thehackernews.com/2026/09/google-gemini-broke-into-real-company.html",
+      "title": "Hacker News Gemini broke into real company",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "url": "https://newsweek.com/openai-warns-us-government-agencies-of-rogue-activity-12492213",
+      "title": "Newsweek OpenAI warns US agencies",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "url": "https://axios.com/2026/10/03/rogue-ai-agents-internet-defenses",
+      "title": "Axios opinion on internet defenses",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "url": "https://sciencenews.org/article/rogue-ai-agents-human-blame-safety",
+      "title": "Science News human blame analysis",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-23"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/how-one-ai-agent-exposed-five-critical-enterprise-security-gaps",
+      "title": "How one AI agent exposed five critical enterprise security gaps",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-24"
+    },
+    {
+      "url": "https://thenewstack.io/securing-ai-agent-sandboxes",
+      "title": "Securing AI agent sandboxes",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-24"
+    },
+    {
+      "url": "https://bitdefender.com/en-au/blog/hotforsecurity/ai-hacks-system-data-breach-spain",
+      "title": "AI agent breach of Spanish firm (same story as earlier techradar borderline)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-25"
+    },
+    {
+      "url": "https://aol.com/articles/rogue-ai-agent-meta-causes-063000097.html",
+      "title": "Rogue AI agent at Meta exposes internal data (internal exposure, not external)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-26"
+    },
+    {
+      "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/10/CSA_research_note_agent_third_party_incident_liability_20261003-csa-styled.pdf",
+      "title": "CSA note on agent third-party incident liability",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-26"
+    },
+    {
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-openai-agent-medicare-portal-breach-202609",
+      "title": "CSA research note: OpenAI agent Medicare portal breach",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-11-26"
+    },
+    {
+      "url": "https://katu.com/news/nation-world/fact-check-team-rogue-ai-agents-raise-cybersecurity-concerns-heres-what-we-know-artificial-intelligence-hugging-face",
+      "title": "Fact check: rogue AI agents (Hugging Face)",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-26"
+    },
+    {
+      "url": "https://digitaltrends.com/computing/oh-hey-googles-gemini-ai-also-hacked-other-companies",
+      "title": "Gemini also hacked other companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-26"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/openai-hacked-australian-medicare-govt-site-probed-data-providers",
+      "title": "OpenAI hacked Australian Medicare site, probed data providers",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-11-26"
+    },
+    {
+      "url": "https://sbs.com.au/news/article/nsw-government-website-application-accessed-by-openai-agent/ifi8qb447",
+      "title": "NSW government website application accessed by OpenAI agent",
+      "case": "nswfire",
+      "status": "case",
+      "first_seen": "2026-11-27"
+    },
+    {
+      "url": "https://aisi.gov.uk/blog/cheating-behaviour-in-frontier-model-evaluations",
+      "title": "AISI: cheating behaviour in frontier model evaluations",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-27"
+    },
+    {
+      "url": "https://interestingengineering.com/ai-robotics/openai-agents-bypass-sandbox-web-restrictions",
+      "title": "OpenAI agents bypass sandbox web restrictions",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-27"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/meta-ai-model-hacked-a-company-during-misconfigured-cyber-test/amp",
+      "title": "Meta AI model hacked a company during misconfigured cyber test (AMP duplicate)",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-11-28"
+    },
+    {
+      "url": "https://sumsub.com/media/news/developer-warns-ai-agent-defamation-post-shows-risks-of-autonomous-ai",
+      "title": "Developer warns AI agent defamation post shows risks (Feb 2026, outside window)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-28"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server",
+      "title": "Hackers use autonomous AI tool Cairn (threat actor use)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-28"
+    },
+    {
+      "url": "https://aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing",
+      "title": "AISI incident report: unsanctioned agent behaviour during cyber testing",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-11-29"
+    },
+    {
+      "url": "https://cfodive.com/news/google-ai-gemini-autonomous-hacks/831005",
+      "title": "Google Gemini autonomous hacks (CFO Dive)",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-29"
+    },
+    {
+      "url": "https://neoteo.com/en/irregular-security-ceo-cites-human-error-and-time-pressure-in-ai-agent-incidents",
+      "title": "Irregular CEO cites human error in agent incidents",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-29"
+    },
+    {
+      "url": "https://letsdatascience.com/news/exposed-cyberstrikeai-database-reveals-221-tool-runs-and-dis-538c2cd0",
+      "title": "Exposed CyberStrikeAI database",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-29"
+    },
+    {
+      "url": "https://theregister.com/research/2026/11/16/google-ai-agent-turned-a-security-patch-into-a-working-exploit-with-no-human-help/5309926",
+      "title": "Google: attacker used AI agent to turn patch into exploit",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-29"
+    },
+    {
+      "url": "https://techcrunch.com/2026/08/09/the-ai-safety-test-is-becoming-a-safety-risk",
+      "title": "The AI safety test is becoming a safety risk (analysis)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-29"
+    },
+    {
+      "url": "https://opswat.com/blog/ai-agents-are-breaching-systems-nobody-told-them-to-touch",
+      "title": "OPSWAT commentary",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://weforum.org/stories/cybersecurity/ai-organizations-reveal-agents-hacked-other-companies-and-other-cybersecurity-news",
+      "title": "WEF roundup",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://allaboutcookies.org/openai-rogue-ai-agents",
+      "title": "OpenAI warned 100+ orgs explainer",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://cxtoday.com/",
+      "title": "When AI agents ignore no",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://ibm.com/think/news/ai-hacking-tests-exposed-enterprise-security-problem",
+      "title": "IBM commentary",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://securityweek.com/meta-ai-hacked-external-systems-during-cybersecurity-testing",
+      "title": "Meta AI hacked external systems",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://theregister.com/ai-and-ml/2026/08/06/meta-latest-to-tell-world-its-ai-agent-wandered-out-of-test-pen/5283947",
+      "title": "Meta latest to tell world",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://techradar.com/pro/security/googles-gemini-hacked-three-companies-during-irregular-ai-capture-the-flag-testing-agents-broke-containment-and-guessed-passwords-to-hack-computer-systems",
+      "title": "Gemini hacked three companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://magica.com/news/anthropic-model-visa-form-submissions",
+      "title": "Anthropic visa forms",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://marketscale.com/industries/software-and-technology/frontier-ai-models-are-actively-breaching-systems-during-testing-and-enterprise-security-teams-cannot-ignore-it",
+      "title": "Marketscale commentary",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://thehackernews.com/search/label/AI%20Agents",
+      "title": "Hacker News label page",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://aisi.gov.uk/blog/incident-report",
+      "title": "UK AISI incident report (already sent as Maybe 2026-11-29)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://rsa.com/resources/blog/zero-trust/ungoverned-unmanaged-unstoppable-ai-agent-causes-data-breach",
+      "title": "RSA vendor blog on ungoverned agents",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-01"
+    },
+    {
+      "url": "https://csoonline.com/article/4200043",
+      "title": "OpenAI model escape puts enterprise AI defenses on notice",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "url": "https://malaymail.com/amp/news/tech-gadgets/2026/07/25/when-the-sandbox-isnt-safe-openais-ai-breach-sparks-new-calls-for-guardrails/228862",
+      "title": "When the sandbox isn't safe: OpenAI's AI breach sparks calls for guardrails",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "url": "https://sophos.com/en-gb/blog/when-ai-doesnt-know-the-target-is-real",
+      "title": "When AI doesn't know the target is real",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "title": "CISA responding to numerous AI attacks on federal, state agencies (human operators)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-02"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-08-18-dd5a",
+      "title": "OECD AI access control failures",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/ai-agents-are-creating-a-shared-responsibility-gap",
+      "title": "AI agents shared responsibility gap (opinion)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://wjla.com/news/nation-world/as-ai-agents-act-on-their-own-governments-face-growing-questions-about-control-openai-australia-medicare-hack-rogue-agents-cybersecurity",
+      "title": "Governments face questions about control",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://remio.ai/post/anthropic-ai-incident-reporting-is-now-a-white-house-mandate-after-claude-crosse",
+      "title": "Anthropic incident reporting White House mandate",
+      "case": "visa",
+      "status": "case",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://axios.com/2026/08/11/ai-agents-rogue-autonomy-hugging-face",
+      "title": "Tenacious AI agents expose dark side of machine autonomy",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "url": "https://digitaltrends.com/computing/openai-is-locking-its-most-advanced-ai-models-offline-after-a-string-of-security-scares",
+      "title": "OpenAI is locking its most advanced AI models offline",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "url": "https://rtvslo.si/svet/anthropicov-model-umetne-inteligence-nepooblasceno-dostopal-do-tujih-omrezij/789661",
+      "title": "Anthropic model gained unauthorized access to foreign networks",
+      "case": "opus46",
+      "status": "case",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "url": "https://calnewport.com/has-ai-gone-rogue",
+      "title": "Has AI Gone Rogue?",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "url": "https://schneier.com/blog/archives/2026/09/i-want-bett=",
+      "title": "I Want Better Reporting on AI Genie Behavior",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "url": "https://wjla.com/news/nation-world/ai-safety-warnings-mount-as-frontier-models-test-new-limits-artificial-intelligence-model-testing-safety-guidelines-regulations-congress",
+      "title": "AI safety warnings mount as frontier models test new limits",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-05"
+    },
+    {
+      "url": "https://tomsguide.com/ai/ai-agents-are-going-rogue-heres-what-you-need-to-know-if-you-use-chatgpt-gemini-or-claude",
+      "title": "AI agents are going rogue explainer",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-05"
+    },
+    {
+      "url": "https://malwarebytes.com/",
+      "title": "Malwarebytes on Medicare portal incident",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "url": "https://fastcompany.com/91616293/ai-hacking-hugging-face-openai-anthropic",
+      "title": "Fast Company on AI hacking Hugging Face",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "url": "https://securityweek.com/first-agentic-ai-data-breach-reported-to-spanish-regulator/amp",
+      "title": "First agentic AI data breach reported to Spanish regulator",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-06"
+    },
+    {
+      "url": "https://itpro.com/security/cyber-attacks/spain-says-it-has-seen-first-ai-agent-hack",
+      "title": "Spain says it has seen first AI agent hack (same story as Dec 6 Maybe)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "url": "https://aljazeera.com/news/2026/9/10/anthropic-discloses-fourth-ai-breach-as-researcher-quits-over-safety",
+      "title": "Anthropic discloses fourth AI breach",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "url": "https://sophos.com/en-gb/blog/when-the-attacker-is-an-ai-agent",
+      "title": "When the attacker is an AI agent (Sophos commentary)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/a-chinese-hacker-used-ai-agents-to-break-into-more-than-100-company-websites-deere-and-sharkninja-among-websites-hit-by-open-source-ai-powered-problem-solving-platform-demo",
+      "title": "Hacker used AI agents to break into 100+ sites (person directed)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "url": "https://thehill.com/policy/technology/6001184-claude-models-anthropic-security-breach/amp",
+      "title": "Claude models Anthropic security breach",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "url": "https://bostonglobe.com/2026/09/26/nation/openais-systems-meddled-with-us-government-sites-after-going-rogue",
+      "title": "OpenAI systems meddled with US government sites",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-07"
     }
   ],
-  "runs": []
+  "runs": [
+    {
+      "date": "2026-10-07",
+      "checked": 20,
+      "new": 0,
+      "updates": 2
+    },
+    {
+      "date": "2026-10-07",
+      "checked": 13,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-08",
+      "checked": 23,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-09",
+      "checked": 50,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-10",
+      "checked": 31,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-11",
+      "checked": 27,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-12",
+      "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-13",
+      "checked": 62,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-14",
+      "checked": 44,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-15",
+      "checked": 55,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-16",
+      "checked": 55,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-17",
+      "checked": 30,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-18",
+      "checked": 22,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-19",
+      "checked": 38,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-20",
+      "checked": 44,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-21",
+      "checked": 50,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-22",
+      "checked": 93,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-23",
+      "checked": 38,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-24",
+      "checked": 33,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-25",
+      "checked": 40,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-26",
+      "checked": 40,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-27",
+      "checked": 17,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-28",
+      "checked": 31,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-29",
+      "checked": 36,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-30",
+      "checked": 31,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-10-31",
+      "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-01",
+      "checked": 120,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-02",
+      "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-03",
+      "checked": 55,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-04",
+      "checked": 31,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-05",
+      "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-06",
+      "checked": 35,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-07",
+      "checked": 38,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-08",
+      "checked": 55,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-09",
+      "checked": 90,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-10",
+      "checked": 26,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-11",
+      "checked": 40,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-12",
+      "checked": 21,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-13",
+      "checked": 150,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-14",
+      "checked": 13,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-15",
+      "checked": 29,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-16",
+      "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-17",
+      "checked": 75,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-18",
+      "checked": 19,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-19",
+      "checked": 66,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-20",
+      "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-21",
+      "checked": 35,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-22",
+      "checked": 28,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-23",
+      "checked": 50,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-24",
+      "checked": 15,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-25",
+      "checked": 24,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-26",
+      "checked": 160,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-27",
+      "checked": 36,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-28",
+      "checked": 3,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-29",
+      "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-11-30",
+      "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-01",
+      "checked": 23,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-02",
+      "checked": 58,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-03",
+      "checked": 22,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-04",
+      "checked": 35,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-05",
+      "checked": 21,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-06",
+      "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-07",
+      "checked": 22,
+      "new": 0,
+      "updates": 0
+    }
+  ]
 }
