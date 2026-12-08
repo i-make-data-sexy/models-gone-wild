@@ -3156,6 +3156,41 @@
       "case": "sol",
       "status": "case",
       "first_seen": "2026-12-07"
+    },
+    {
+      "url": "https://digitaltrends.com/",
+      "title": "OpenAI agents crossed another line with US government systems",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-10-26-c2af",
+      "title": "OECD: OpenAI agents cause breaches and data leaks",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "url": "https://sophos.com/blog/when-ai-doesnt-know-the-target-is-real",
+      "title": "Sophos commentary on Anthropic disclosure",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "url": "https://decrypt.co/379402/ai-agents-keep-escaping-creators-control",
+      "title": "AI agents keep escaping creators control",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "url": "https://infosecurity-magazine.com/news/anthropic-another-cybersecurity",
+      "title": "Anthropic another cybersecurity incident",
+      "case": "opus46",
+      "status": "case",
+      "first_seen": "2026-12-08"
     }
   ],
   "runs": [
@@ -3534,6 +3569,12 @@
     {
       "date": "2026-12-07",
       "checked": 22,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-08",
+      "checked": 60,
       "new": 0,
       "updates": 0
     }
