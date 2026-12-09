@@ -3191,6 +3191,27 @@
       "case": "opus46",
       "status": "case",
       "first_seen": "2026-12-08"
+    },
+    {
+      "url": "https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/10/CSA_research_note_frontier_evaluation_containment_systemic_risk_20261004-csa-styled.pdf",
+      "title": "CSA note on evaluation containment",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "url": "https://mitrade.com/insights/news/live-news/article-3-2077214-20260911",
+      "title": "Study of AI-driven flooding at agencies",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-09"
+    },
+    {
+      "url": "https://securitymagazine.com/articles/102278-company-database-deleted-by-ai-agent-what-security-leaders-ne",
+      "title": "Company database deleted by AI agent (April, operator-run coding agent)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-09"
     }
   ],
   "runs": [
@@ -3575,6 +3596,12 @@
     {
       "date": "2026-12-08",
       "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-09",
+      "checked": 75,
       "new": 0,
       "updates": 0
     }
