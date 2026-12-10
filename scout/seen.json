@@ -3212,6 +3212,62 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-09"
+    },
+    {
+      "url": "https://securityweek.com/first-agentic-ai-data-breach-reported-to-spanish-regulator",
+      "title": "Spanish regulator agentic breach (already flagged Dec 6)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "url": "https://darkreading.com/cyberattacks-data-breaches/ai-agent-breaches-spanish-organization-personal-data",
+      "title": "Spanish regulator agentic breach (already flagged Dec 6)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-07-27-178e",
+      "title": "Commentary or aggregator, no new facts",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-10-02-a94f",
+      "title": "Commentary or aggregator, no new facts",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "url": "https://opswat.com/blog/when-ai-agents-leave-the-test-environment",
+      "title": "Commentary or aggregator, no new facts",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "url": "https://techopedia.com/openais-rogue-agent-frontier-ai-data-centers-x-money-it-news",
+      "title": "Commentary or aggregator, no new facts",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "url": "https://cohesity.com/blogs/when-ai-agents-go-rogue",
+      "title": "Commentary or aggregator, no new facts",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "url": "https://venturebeat.com/ai/ai-agents-have-routed-around-access-blocks-only-9-of-companies-in-venturebeats-august-survey-isolate-high-risk-agents",
+      "title": "Commentary or aggregator, no new facts",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-10"
     }
   ],
   "runs": [
@@ -3602,6 +3658,12 @@
     {
       "date": "2026-12-09",
       "checked": 75,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-10",
+      "checked": 60,
       "new": 0,
       "updates": 0
     }
