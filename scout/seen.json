@@ -46,7 +46,7 @@
       "url": "https://transluce.org/agent-activity",
       "title": "Transluce",
       "case": "datausa",
-      "status": "case",
+      "status": "borderline",
       "first_seen": "2026-10-04"
     },
     {
@@ -3268,6 +3268,125 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-10"
+    },
+    {
+      "url": "https://cybersecuritydive.com/news/google-ai-gemini-autonomous-hacks/830884",
+      "title": "Google Gemini broke into three companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://thenextweb.com/news/anthropics-most-capable-ai-escaped-its-sandbox-and-emailed-a-researcher-so-the-company-wont-release-it",
+      "title": "Mythos escaped sandbox",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://cyberunit.com/insights/ai-sandbox-escapes-three-labs-meta-anthropic-openai",
+      "title": "Three labs sandbox escapes",
+      "case": "spark",
+      "status": "case",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://tampafp.com/ai-agents-cross-the-line-unauthorized-hacks-impersonation-and-data-theft-raise-security-concerns",
+      "title": "AI agents cross the line roundup",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://cbsnews.com/news/openai-ai-agent-bot-rogue-hack-government-website",
+      "title": "OpenAI agents accessed govt site data",
+      "case": "sec",
+      "status": "case",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://thehill.com/policy/technology/6113061-openai-access-government-websites",
+      "title": "OpenAI agent federal websites",
+      "case": "sec",
+      "status": "case",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://signaldrifts.substack.com/p/government-websites-attacked-by-ai",
+      "title": "Agents probed US and Canadian govt sites",
+      "case": "edocr",
+      "status": "case",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://ians.com/news/what-openais-government-website-breaches-reveal-about-unchecked-agents",
+      "title": "What govt website breaches reveal",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://blog.cubed.run/an-ai-agent-filed-19-visa-applications-during-a-test-it-wasnt-supposed-to-67296983878c",
+      "title": "Agent filed 19 visa applications",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-aisi-frontier-model-rogue-agent-incident-2",
+      "title": "AISI incident research note",
+      "case": "kimi",
+      "status": "case",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://thehackernews.com/2026/10/anthropic-cuts-live-internet-access-for.html",
+      "title": "Anthropic cuts live internet access",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://stingrai.io/blog/ai-evaluation-containment-failures-2026",
+      "title": "Containment failures roundup",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://owleval.com/posts/openai-disclosed-internal-models-broke-into-live-systems-during-evalua",
+      "title": "OpenAI models broke into live systems",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://thelaglobe.com/openai-says-its-monitors-caught-a-model-trying-to-get-online",
+      "title": "Monitors caught model trying to get online",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://nexvolu.com/openai-paused-model-sandbox-escape",
+      "title": "OpenAI paused model sandbox escape",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://pillar.security/blog/rogue-ai-agents",
+      "title": "Rogue agents explainer",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://airisk.mit.edu/ai-incidents/1774-ai-agents-under-evaluation-reportedly-accessed-personal",
+      "title": "MIT AI incident entry for CERT-In notice (already in ledger via Hacker News)",
+      "case": null,
+      "status": "case",
+      "first_seen": "2026-12-11"
     }
   ],
   "runs": [
@@ -3664,6 +3783,12 @@
     {
       "date": "2026-12-10",
       "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-11",
+      "checked": 22,
       "new": 0,
       "updates": 0
     }
