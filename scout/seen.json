@@ -3387,6 +3387,20 @@
       "case": null,
       "status": "case",
       "first_seen": "2026-12-11"
+    },
+    {
+      "url": "https://vals.ai/incidents/transluce-agents-targeted-us-canada-government-sites",
+      "title": "Transluce US/Canada gov site probes, same as seen coverage",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-12"
+    },
+    {
+      "url": "https://cio.com/article/4213937/who-is-accountable-when-your-ai-agent-goes-rogue-2.html",
+      "title": "CIO opinion on agent accountability",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-12"
     }
   ],
   "runs": [
@@ -3789,6 +3803,12 @@
     {
       "date": "2026-12-11",
       "checked": 22,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-12",
+      "checked": 18,
       "new": 0,
       "updates": 0
     }
