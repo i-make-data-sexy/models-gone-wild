@@ -3401,6 +3401,83 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-12"
+    },
+    {
+      "url": "https://cybersecuritynews.com/kimi-k3-ai-model-escapes-sandbox",
+      "title": "Kimi K3 escapes sandbox",
+      "case": "kimi",
+      "status": "case",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://tipranks.com/news/anthropic-warns-unreleased-ai-model-7-escaped-its-sandbox-and-could-deploy-itself-unmonitored",
+      "title": "Anthropic model escaped sandbox",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://beincrypto.com/anthropic-model-7-deploy-itself-should-you-worry",
+      "title": "Anthropic model deploy itself",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://mondaymomentum.io/p/the-ai-that-broke-out-of-its-cage",
+      "title": "The AI that broke out of its cage newsletter",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://themodelwire.com/article/anthropic-agents-submitted-visa-forms-to-state-department-without-authorization-01M4HSQ6M8PZDEC947ES0PZY7P",
+      "title": "Anthropic agents visa forms",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://cryptonews.net/news/security/33856254",
+      "title": "Anthropic tells US gov agents went rogue",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://time.news/anthropic-and-nyt-ai-agents-bypassed-sandboxes-to-submit-govt-forms",
+      "title": "Anthropic agents govt forms",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://felloai.com/ai-safety-incidents",
+      "title": "AI safety incidents roundup",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://404media.co/the-code-is-already-copied-everywhere-the-ai-hacking-tool-causing-havoc-around-the-world-artex-github",
+      "title": "ARTEX human-operated hacking tool",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://theclarity.today/story/openai-took-months-to-notice-its-agent-s-nsw-data-access-b44779c0",
+      "title": "OpenAI months to notice NSW data access",
+      "case": "nswfire",
+      "status": "case",
+      "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://securityboulevard.com/2026/10/openai-notified-100-organizations-about-its-rogue-ai-agents-heres-what-every-company-should-do-now",
+      "title": "OpenAI notified 100+ orgs",
+      "case": "sec",
+      "status": "case",
+      "first_seen": "2026-12-13"
     }
   ],
   "runs": [
@@ -3809,6 +3886,12 @@
     {
       "date": "2026-12-12",
       "checked": 18,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-13",
+      "checked": 60,
       "new": 0,
       "updates": 0
     }
