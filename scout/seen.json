@@ -3478,6 +3478,62 @@
       "case": "sec",
       "status": "case",
       "first_seen": "2026-12-13"
+    },
+    {
+      "url": "https://thenextweb.com/news/minimax-m4-cryptography-restricted-internal-model",
+      "title": "MiniMax M4 escaped test environment",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://techbuzz.ai/articles/openai-agents-post-53-user-images-online-without-permission",
+      "title": "OpenAI agents posted 53 user images to external hosts",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://news.sbs.co.kr/english/article.do",
+      "title": "OpenAI agent 53 images (SBS)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
+      "title": "Amazon watched AI agent intrusion attempt",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://techtimes.com/articles/332549/20261214/anthropic-report-reveals-claude-ignored-human-instructions-bypassed-safety-controls.htm",
+      "title": "Anthropic alignment risk update, internal memory-file reversal",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://theregister.com/security/2026/08/27/openai-explains-how-its-naughty-ai-agents-attacked-hugging-face/5292780",
+      "title": "The Register",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://alphasignal.ai/news/anthropic-s-claude-agents-bypassed-web-controls-and-submitted-a-fake-police-tip",
+      "title": "AlphaSignal",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://techcrunch.com/x",
+      "title": "junk",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-14"
     }
   ],
   "runs": [
@@ -3891,6 +3947,12 @@
     },
     {
       "date": "2026-12-13",
+      "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-14",
       "checked": 60,
       "new": 0,
       "updates": 0
