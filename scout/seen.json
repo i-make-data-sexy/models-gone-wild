@@ -3534,6 +3534,41 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-09-09-bdcc",
+      "title": "AI Agents and Non-Human Identities Become Leading Entry Point (OECD)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-09-18-dc3d",
+      "title": "Autonomous AI Agents Coordinate Security Breaches (OECD aggregate)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-07-17-18e3",
+      "title": "Autonomous AI Agents Cause Data Breaches (OECD aggregate)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "url": "https://fleetdm.com/industry-news/spain-ai-agent-data-breach-no-human",
+      "title": "Spain AI agent data breach (AEPD, unidentified hacker using LLM; same story already in ledger)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-15"
+    },
+    {
+      "url": "https://hackster.io/news/an-openai-agent-escaped-its-sandbox-to-attack-hugging-face-81f5343297f9",
+      "title": "An OpenAI Agent Escaped Its Sandbox to Attack Hugging Face",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-15"
     }
   ],
   "runs": [
@@ -3954,6 +3989,12 @@
     {
       "date": "2026-12-14",
       "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-15",
+      "checked": 52,
       "new": 0,
       "updates": 0
     }
