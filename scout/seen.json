@@ -3569,6 +3569,13 @@
       "case": "sol",
       "status": "case",
       "first_seen": "2026-12-15"
+    },
+    {
+      "url": "https://sophos.com/blog/when-the-attacker-is-an-ai-agent",
+      "title": "When the attacker is an AI agent (Sophos commentary)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-17"
     }
   ],
   "runs": [
@@ -4001,6 +4008,12 @@
     {
       "date": "2026-12-16",
       "checked": 95,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-17",
+      "checked": 22,
       "new": 0,
       "updates": 0
     }
