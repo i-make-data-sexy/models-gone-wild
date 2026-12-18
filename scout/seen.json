@@ -3576,6 +3576,20 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-17"
+    },
+    {
+      "url": "https://breached.company/inside-ai-agent-breach-pattern-workos-doordash-openai-bell-canada",
+      "title": "Inside the AI agent breach pattern (roundup)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-18"
+    },
+    {
+      "url": "https://cyber.gov.au/about-us/view-all-content/news/when-ai-agents-take-unexpected-actions",
+      "title": "When AI agents take unexpected actions (ACSC guidance)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-18"
     }
   ],
   "runs": [
@@ -4014,6 +4028,12 @@
     {
       "date": "2026-12-17",
       "checked": 22,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-18",
+      "checked": 60,
       "new": 0,
       "updates": 0
     }
