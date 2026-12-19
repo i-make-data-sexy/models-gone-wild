@@ -3590,6 +3590,20 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-18"
+    },
+    {
+      "url": "https://assets.theregister.com/2026/10/01/202620",
+      "title": "AI agents hacked the hackers (duplicate of DIVD borderline, Oct 1)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials",
+      "title": "Autonomous AI attack targeted Perplexity (attacker-operated)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-19"
     }
   ],
   "runs": [
@@ -4034,6 +4048,12 @@
     {
       "date": "2026-12-18",
       "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-19",
+      "checked": 20,
       "new": 0,
       "updates": 0
     }
