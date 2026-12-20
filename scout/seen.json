@@ -3604,6 +3604,13 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-19"
+    },
+    {
+      "url": "https://hexnode.com/threat-watch/openai-agents-website-probing-security-risk",
+      "title": "Hexnode threat watch on OpenAI agent website probing",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-20"
     }
   ],
   "runs": [
@@ -4054,6 +4061,12 @@
     {
       "date": "2026-12-19",
       "checked": 20,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-20",
+      "checked": 31,
       "new": 0,
       "updates": 0
     }
