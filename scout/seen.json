@@ -3611,6 +3611,13 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-20"
+    },
+    {
+      "url": "https://cybersecuritynews.com/openai-ai-agents",
+      "title": "OpenAI AI Agents Bypass Security Restrictions and Access Government Systems Without Permission",
+      "case": "medicare",
+      "status": "case",
+      "first_seen": "2026-12-21"
     }
   ],
   "runs": [
@@ -4067,6 +4074,12 @@
     {
       "date": "2026-12-20",
       "checked": 31,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-21",
+      "checked": 60,
       "new": 0,
       "updates": 0
     }
