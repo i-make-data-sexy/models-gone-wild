@@ -3618,6 +3618,55 @@
       "case": "medicare",
       "status": "case",
       "first_seen": "2026-12-21"
+    },
+    {
+      "url": "https://letsdatascience.com/news/hexpm-traces-server-exploit-to-researchers-ai-agent-d6f50533",
+      "title": "Hex.pm traces server exploit to researcher's AI agent",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://cybersecuritynews.com/ai-agent-hacks-six-hex-pm-servers/amp",
+      "title": "Hex.pm researcher AI agent incident (duplicate coverage)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://securityonline.info/hex-security-incident-ai-agent",
+      "title": "Hex.pm researcher AI agent incident (duplicate coverage)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://runtimewire.com/article/hex-ai-agent-live-registry-exploit-follow-up",
+      "title": "Hex.pm researcher AI agent incident (duplicate coverage)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://orcarouter.ai/blog/2026-12-07-hexpm-researcher-ai-agent-exploited-production",
+      "title": "Hex.pm researcher AI agent incident (duplicate coverage)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://aikido.dev/blog/ai-incidents-root-causes-patterns",
+      "title": "roundup/advisory",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "url": "https://bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks",
+      "title": "roundup/advisory",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-22"
     }
   ],
   "runs": [
@@ -4079,6 +4128,12 @@
     },
     {
       "date": "2026-12-21",
+      "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-22",
       "checked": 60,
       "new": 0,
       "updates": 0
