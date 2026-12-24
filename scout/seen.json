@@ -3695,6 +3695,20 @@
       "case": null,
       "status": "borderline",
       "first_seen": "2026-12-23"
+    },
+    {
+      "url": "https://insurancebusinessmag.com/uk/news/technology/rogue-ai-agents-ftc-chief-says-developers-are-liable-as-openai-admits-user-data-leak-591406.aspx",
+      "title": "FTC chief says developers liable for rogue agents",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://news4jax.com/business/2026/10/19/ai-agents-are-only-as-good-as-the-personal-information-you-share-that-raises-privacy-concerns",
+      "title": "AI agents and personal information privacy",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-24"
     }
   ],
   "runs": [
@@ -4169,6 +4183,12 @@
     {
       "date": "2026-12-23",
       "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-24",
+      "checked": 19,
       "new": 0,
       "updates": 0
     }
