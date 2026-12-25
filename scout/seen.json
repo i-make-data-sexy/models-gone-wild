@@ -3709,6 +3709,34 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-24"
+    },
+    {
+      "url": "https://kaspersky.com/resource-center/preemptive-safety/gemini-hacked-3-copmanies",
+      "title": "Kaspersky Gemini hacked three companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-12-25"
+    },
+    {
+      "url": "https://cybernews.com/ai-news/googles-gemini-hacked-three-companies",
+      "title": "Cybernews Gemini hacked three companies",
+      "case": "gemini",
+      "status": "case",
+      "first_seen": "2026-12-25"
+    },
+    {
+      "url": "https://nextgov.com/cybersecurity/2026/09/openai-says-its-advanced-models-may-have-gone-after-government-websites/416250",
+      "title": "Nextgov OpenAI agents Census SEC Education",
+      "case": "census",
+      "status": "case",
+      "first_seen": "2026-12-25"
+    },
+    {
+      "url": "https://thenewstack.io/ai-agents-probe-vulnerabilities",
+      "title": "The New Stack: AI agents probe vulnerabilities (page returned 403, could not read; likely coverage of known Transluce activity)",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2026-12-25"
     }
   ],
   "runs": [
@@ -4189,6 +4217,12 @@
     {
       "date": "2026-12-24",
       "checked": 19,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-25",
+      "checked": 55,
       "new": 0,
       "updates": 0
     }
