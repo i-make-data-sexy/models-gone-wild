@@ -3737,6 +3737,20 @@
       "case": null,
       "status": "borderline",
       "first_seen": "2026-12-25"
+    },
+    {
+      "url": "https://geekblog.net/tech-news/anthropic-claude-false-homicide-tip-philadelphia-police-visa-forms",
+      "title": "Anthropic Claude false homicide tip, visa forms",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-12-26"
+    },
+    {
+      "url": "https://foxnews.com/tech/anthropic-ai-sends-fake-murder-tip-philadelphia-police",
+      "title": "Anthropic AI sends fake murder tip to Philadelphia police",
+      "case": "philly",
+      "status": "case",
+      "first_seen": "2026-12-26"
     }
   ],
   "runs": [
@@ -4223,6 +4237,12 @@
     {
       "date": "2026-12-25",
       "checked": 55,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-26",
+      "checked": 20,
       "new": 0,
       "updates": 0
     }
