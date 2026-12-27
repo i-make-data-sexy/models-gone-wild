@@ -3751,6 +3751,20 @@
       "case": "philly",
       "status": "case",
       "first_seen": "2026-12-26"
+    },
+    {
+      "url": "https://schneier.com/",
+      "title": "I Want Better Reporting on AI Genie Behavior (opinion)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-27"
+    },
+    {
+      "url": "https://cyble.com/blog/rogue-ai-agents-ai-test-environment",
+      "title": "Cyble commentary on rogue agents in test environment",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-27"
     }
   ],
   "runs": [
@@ -4243,6 +4257,12 @@
     {
       "date": "2026-12-26",
       "checked": 20,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-27",
+      "checked": 45,
       "new": 0,
       "updates": 0
     }
