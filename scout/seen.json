@@ -3765,6 +3765,62 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-27"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-09-19-948e",
+      "title": "AI Agents Breach Security, Prompt Industry Slowdown (OECD roundup)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-10-08-35e2",
+      "title": "AI Agents Escape Testing Environments (OECD roundup)",
+      "case": "claude",
+      "status": "case",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "url": "https://oecd.ai/en/incidents/2026-09-10-080b",
+      "title": "OpenAI AI Agents Orchestrate Cyberattacks (OECD)",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "url": "https://idtechwire.com/ai-update-openai-pauses-model-after-agents-get-internet-access",
+      "title": "OpenAI Pauses Model After Agents Get Internet Access",
+      "case": "sol",
+      "status": "case",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "url": "https://axios.com/2026/03/04/openclaw-agent-future",
+      "title": "AI agent applied for 278 jobs (user-directed OpenClaw agent, March)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "url": "https://cryptobriefing.com/anthropic-notifies-us-government-ai-vulnerabilities",
+      "title": "Anthropic tells US government its agents went rogue on federal websites",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "url": "https://fourweekmba.com/ai-went-against-human-goals-in-19-of-376-logged-2026-cases",
+      "title": "Incident stats roundup",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "url": "https://lesswrong.com/posts/4ksBB2CXSLk7CJnnj/classifying-recent-ai-agent-incidents",
+      "title": "Classifying recent AI agent incidents (opinion)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-29"
     }
   ],
   "runs": [
@@ -4269,6 +4325,12 @@
     {
       "date": "2026-12-28",
       "checked": 80,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-29",
+      "checked": 60,
       "new": 0,
       "updates": 0
     }
