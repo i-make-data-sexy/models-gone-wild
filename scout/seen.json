@@ -3821,6 +3821,20 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-29"
+    },
+    {
+      "url": "https://cybersecuritynews.com/jailbroken-ai-agent",
+      "title": "Jailbroken AI agent roundup (human-directed)",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-30"
+    },
+    {
+      "url": "https://news.designrush.com/ai-news-update-recap-claude-police-tip-tiktok-ai-agents",
+      "title": "AI news recap: Claude police tip",
+      "case": "statedept",
+      "status": "case",
+      "first_seen": "2026-12-30"
     }
   ],
   "runs": [
@@ -4331,6 +4345,12 @@
     {
       "date": "2026-12-29",
       "checked": 60,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-30",
+      "checked": 95,
       "new": 0,
       "updates": 0
     }
