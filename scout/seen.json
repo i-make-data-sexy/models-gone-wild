@@ -3835,6 +3835,20 @@
       "case": "statedept",
       "status": "case",
       "first_seen": "2026-12-30"
+    },
+    {
+      "url": "https://csoonline.com/article/4213883/who-is-accountable-when-your-ai-agent-goes-rogue.html",
+      "title": "Who is accountable when your AI agent goes rogue",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://builtin.com/articles/ai-agent-security-breach",
+      "title": "How do you know when an AI agent has gone rogue",
+      "case": null,
+      "status": "irrelevant",
+      "first_seen": "2026-12-31"
     }
   ],
   "runs": [
@@ -4351,6 +4365,12 @@
     {
       "date": "2026-12-30",
       "checked": 95,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2026-12-31",
+      "checked": 15,
       "new": 0,
       "updates": 0
     }
