@@ -3849,6 +3849,13 @@
       "case": null,
       "status": "irrelevant",
       "first_seen": "2026-12-31"
+    },
+    {
+      "url": "https://incidentdatabase.ai/reports/8173",
+      "title": "CERT-In advisory, repeat coverage of already-emailed story",
+      "case": null,
+      "status": "borderline",
+      "first_seen": "2027-01-01"
     }
   ],
   "runs": [
@@ -4371,6 +4378,12 @@
     {
       "date": "2026-12-31",
       "checked": 15,
+      "new": 0,
+      "updates": 0
+    },
+    {
+      "date": "2027-01-01",
+      "checked": 33,
       "new": 0,
       "updates": 0
     }
